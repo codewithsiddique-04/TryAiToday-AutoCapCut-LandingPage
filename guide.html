@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Guide: TryAIToday AutoCapCut</title>
+<meta name="description" content="How to use AutoCapCut: sign in, pick a CapCut project and a media folder, name your files by time, build the timeline, and add an edit file." />
+<link rel="icon" href="assets/icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+<!-- @header -->
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="30" height="30" /><span><b>TryAIToday AutoCapCut</b><small>Flow to CapCut, in one click</small></span></a>
+    <button class="menu" type="button" aria-label="Open the menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="links" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="guide.html" aria-current="page">Guide</a>
+      <a href="edit-file.html">Edit file</a>
+      <a href="sounds.html">Sounds</a>
+      <a href="transitions.html">Transitions</a>
+      <a href="overlays.html">Overlays</a>
+      <a href="styles.html">Styles</a>
+      <a class="discord" href="https://discord.gg/5sxVBf3kx8" target="_blank" rel="noopener" aria-label="Join our Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.369a19.8 19.8 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.865-.608 1.249a18.3 18.3 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.7 19.7 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.08.08 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.8 19.8 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.06.06 0 0 0-.031-.028ZM8.02 15.331c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.955-2.42 2.157-2.42 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.955 2.419-2.157 2.419Zm7.975 0c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.955-2.42 2.157-2.42 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.419-2.157 2.419Z"/></svg></a>
+      <a class="btn btn-metal btn-sm" href="index.html#download">Download</a>
+    </nav>
+  </div>
+</header>
+<!-- /@header -->
+
+<main class="wrap">
+  <div class="page-head">
+    <h1 class="h1">Guide</h1>
+    <p class="lede">Everything you need for your first build, and for the ones after it.</p>
+    <nav class="toc" aria-label="On this page">
+      <a href="#start">Get started</a><a href="#naming">Name your files</a><a href="#build">Build</a>
+      <a href="#motion">Motion and transitions</a><a href="#videos">Video clips</a><a href="#editfile">Edit file</a>
+      <a href="#settings">Settings</a><a href="#trouble">If something goes wrong</a>
+    </nav>
+  </div>
+
+  <article class="prose">
+    <h2 id="start">Get started</h2>
+    <ol>
+      <li>Install CapCut desktop and open it once, so it creates its projects folder.</li>
+      <li>Open AutoCapCut and sign in with Google. One account works on up to 3 computers.</li>
+      <li>Make a CapCut project with your voiceover in it. You can do it in CapCut, or with <b>+ New</b> in AutoCapCut: give it a name and pick the voiceover file, without opening CapCut.</li>
+    </ol>
+    <div class="callout"><b>Close CapCut before you build.</b> CapCut can't receive edits while it is open, and it would write its own copy over the new timeline. The status at the top of AutoCapCut shows whether CapCut is running.</div>
+
+    <h2 id="naming">Name your files by their time</h2>
+    <p>Each picture or video is named by the moment it starts in the voiceover. It stays on screen until the next one starts; the last one runs to the end of the voice.</p>
+    <ul>
+      <li><code>00-04-289.png</code>: 0 minutes, 4 seconds, 289 milliseconds.</li>
+      <li><code>01-12.jpg</code>: 1 minute, 12 seconds.</li>
+      <li><code>01-02-05.png</code>: 1 hour, 2 minutes, 5 seconds.</li>
+      <li><code>00-04-289.mp4</code>: a video clip at 0:04.289.</li>
+    </ul>
+    <p class="muted">Dashes or underscores both work. A Flow date stamp after the time (<code>00-04-289_20261207120000.png</code>) is ignored. Pictures named by a word, like <code>barrel.png</code>, don't go on the timeline: an edit file uses them.</p>
+    <div class="callout"><b>With Flow Automator:</b> tag each prompt with its time, like <code>#00-04-289</code>, and set it to 1 result per prompt. Each download is then named after its tag. With 2 or more results per prompt Flow adds <code>_v1</code>, and those names are no longer read as times.</div>
+    <p>Pictures can sit in subfolders of the media folder, so Flow Automator's <code>Images/batch_…</code> and <code>Videos/batch_…</code> folders work as they are. When the same time is there twice, the newest file is used.</p>
+
+    <h2 id="build">Build the timeline</h2>
+    <ol>
+      <li>Pick the project in the <b>Project</b> list.</li>
+      <li>Choose the <b>media folder</b>. AutoCapCut remembers it for that project, and shows how many files go on the timeline.</li>
+      <li>Set the motion and transitions you want (both optional).</li>
+      <li>Press <b>Build timeline</b>. When it is done, press <b>Open in CapCut</b>.</li>
+    </ol>
+    <p>Each build replaces the project's picture track and keeps your voiceover. A backup of the project is saved first, so you can always go back.</p>
+
+    <h2 id="motion">Motion and transitions</h2>
+    <h3>Motion</h3>
+    <p>Zoom in, zoom out, alternate, pan left or right, tilt up or down, diagonal, drift or breathe, on every picture, or <b>Random mix</b> for a different one on each. <b>Amount</b> sets how strong it is. Motion goes on pictures only; video clips play as they are.</p>
+    <h3>Transitions</h3>
+    <p>One transition on every cut, or a random mix of the ones you pick. The list comes from the CapCut transitions you already have, so add a transition to any CapCut project once to make it show up here.</p>
+
+    <h2 id="videos">Video clips</h2>
+    <p>Put Flow videos in the media folder, named by their time like pictures. Each clip plays from start to end, sped up or slowed down so it fills its slot exactly: an 8-second clip in a 4-second slot plays at 2&times;, in a 12-second slot at 0.67&times;. When a picture and a video share a time, the video is used.</p>
+    <p class="muted">CapCut plays clips at 0.1&times; to 100&times;. A clip in a slot more than 10 times its length ends early, and the build says which one. Video sound starts muted; turn it up with <b>Video clip audio</b> on the Motion tab.</p>
+
+    <h2 id="editfile">Edit file</h2>
+    <p>An edit file turns the timeline into a documentary edit: captions that type on, labels, counters, map pins and routes, circles and underlines, cut-outs that move in, overlays, a layer style, drawn transitions and sounds, scene by scene.</p>
+    <ol>
+      <li>Open the <a href="edit-file.html">edit file rules</a> and copy them.</li>
+      <li>Paste them into ChatGPT, Claude or Gemini, followed by your scene lines (each line with its time).</li>
+      <li>Save the reply as a <code>.json</code> file, and load it on the <b>Edit file</b> tab.</li>
+      <li>AutoCapCut checks it against your project and folder and lists anything missing, before you build.</li>
+    </ol>
+    <p>Browse what you can use: <a href="sounds.html">sounds</a>, <a href="transitions.html">transitions</a>, <a href="overlays.html">overlays</a> and <a href="styles.html">styles</a>. Cut-outs come from pictures named by a word, made on a flat green background.</p>
+    <p class="muted">Free accounts get 3 builds with an edit file on each computer. Lifetime makes them unlimited. A build that fails gives its free build back.</p>
+
+    <h2 id="settings">Settings</h2>
+    <ul>
+      <li><b>Plan</b>: Free or Lifetime, and how many free edit-file builds are left on this computer. <b>Get Lifetime</b> opens a secure Dodo Payments checkout in your browser; AutoCapCut unlocks by itself once the payment goes through.</li>
+      <li><b>Computers</b>: the computers signed in with your account, up to 3.</li>
+      <li><b>CapCut projects folder</b>: change it if CapCut keeps its projects somewhere else.</li>
+    </ul>
+
+    <h2 id="trouble">If something goes wrong</h2>
+    <ul>
+      <li><b>"No timecoded images or videos"</b>: the file names aren't read as times. Check them against <a href="#naming">the formats above</a>.</li>
+      <li><b>Pictures spread evenly instead of at their times</b>: fewer than 6 in 10 names were read as times, so AutoCapCut spaced them evenly. Rename the rest.</li>
+      <li><b>The timeline didn't change</b>: CapCut was open during the build. Close it, build again, then open the project.</li>
+      <li><b>No voiceover found</b>: add the voiceover to the CapCut project first, or make the project with <b>+ New</b>.</li>
+    </ul>
+    <p>Still stuck? Ask in our <a href="https://discord.gg/5sxVBf3kx8" target="_blank" rel="noopener">Discord</a> or email <a href="mailto:codewithsiddique@gmail.com">codewithsiddique@gmail.com</a>.</p>
+  </article>
+</main>
+
+<!-- @footer -->
+<footer class="foot">
+  <div class="wrap foot__row">
+    <nav aria-label="Footer">
+      <a href="guide.html">Guide</a><a href="edit-file.html">Edit file rules</a><a href="sounds.html">Sounds</a>
+      <a href="index.html#pricing">Pricing</a><a href="refund.html">Refund</a><a href="privacy.html">Privacy</a>
+      <a href="index.html#terms">Terms</a><a href="https://discord.gg/5sxVBf3kx8" target="_blank" rel="noopener">Discord</a><a href="mailto:codewithsiddique@gmail.com">Contact</a>
+    </nav>
+    <div class="c">© 2026 TryAIToday AutoCapCut</div>
+  </div>
+  <div class="wrap disc">Not affiliated with, endorsed by, or sponsored by ByteDance, CapCut or Google. CapCut is a trademark of its owner; Google Flow is a trademark of Google LLC.</div>
+</footer>
+<!-- /@footer -->
+<script src="assets/site.js"></script>
+</body>
+</html>

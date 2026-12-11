@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Edit file rules: TryAIToday AutoCapCut</title>
+<meta name="description" content="The AutoCapCut edit file rules for ChatGPT, Claude and Gemini: copy them, paste your scene lines, and get a documentary edit file back." />
+<link rel="icon" href="assets/icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+<!-- @header -->
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="30" height="30" /><span><b>TryAIToday AutoCapCut</b><small>Flow to CapCut, in one click</small></span></a>
+    <button class="menu" type="button" aria-label="Open the menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="links" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="guide.html">Guide</a>
+      <a href="edit-file.html" aria-current="page">Edit file</a>
+      <a href="sounds.html">Sounds</a>
+      <a href="transitions.html">Transitions</a>
+      <a href="overlays.html">Overlays</a>
+      <a href="styles.html">Styles</a>
+      <a class="discord" href="https://discord.gg/5sxVBf3kx8" target="_blank" rel="noopener" aria-label="Join our Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.369a19.8 19.8 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.865-.608 1.249a18.3 18.3 0 0 0-5.487 0 12.6 12.6 0 0 0-.617-1.25.077.077 0 0 0-.079-.036A19.7 19.7 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.08.08 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.8 19.8 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.06.06 0 0 0-.031-.028ZM8.02 15.331c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.955-2.42 2.157-2.42 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.955 2.419-2.157 2.419Zm7.975 0c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.955-2.42 2.157-2.42 1.211 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.419-2.157 2.419Z"/></svg></a>
+      <a class="btn btn-metal btn-sm" href="index.html#download">Download</a>
+    </nav>
+  </div>
+</header>
+<!-- /@header -->
+
+<main class="wrap">
+  <div class="page-head">
+    <h1 class="h1">Edit file rules</h1>
+    <p class="lede">An edit file tells AutoCapCut what to draw on each shot: captions, labels, counters, map pins, routes, cut-outs, overlays and sounds. A chatbot can write it for you from these rules.</p>
+  </div>
+
+  <article class="prose">
+    <h2>Have a chatbot write it</h2>
+    <ol>
+      <li>Copy the rules below, or download them as a text file.</li>
+      <li>Paste them into ChatGPT, Claude or Gemini (free plans work too), or attach the file.</li>
+      <li>Send your scene lines, each with its time, and say the look you want. For example: <i>"Write the edit file for these lines. Paper style, map pins for the ports, a counter for the price."</i></li>
+      <li>Save the reply as <code>edit.json</code> and load it on AutoCapCut's <b>Edit file</b> tab. It checks the file against your project and media folder before you build.</li>
+    </ol>
+    <p class="muted">To change something later, paste the rules and your edit file, and say what to change.</p>
+
+    <h2>What one looks like</h2>
+    <p>Two shots: the first with a label that stamps on, a cut-out that pops in and a caption with a highlighted word; then a paper tear into a map with a route and a pin.</p>
+    <div class="codebox"><button class="copy" type="button" data-copy-from="example">Copy</button><pre id="example">{
+  "version": 4,
+  "look":  { "style": "paper", "grain": true },
+  "sound": { "pops": true, "whooshes": true },
+  "scenes": [
+    { "bg": "00-00-000",
+      "camera": { "move": "push-in", "amount": 0.12 },
+      "layers": [
+        { "text": "1956", "style": "label", "x": -0.78, "y": -0.75,
+          "enter": "pop", "at": "00-00-500", "sound": "stamp" },
+        { "cutout": "barrel", "sticker": true, "x": 0.5, "y": 0.1,
+          "width": 0.2, "enter": "pop", "at": "00-01-800", "sound": "thud" },
+        { "text": "Ships were loaded BY HAND", "style": "caption",
+          "y": 0.78, "enter": "type", "at": "00-02-400",
+          "mark": { "words": "BY HAND", "at": "00-03-600" } } ] },
+    { "bg": "00-06-100", "image": "map-world",
+      "camera": { "move": "drift", "amount": 0.06 },
+      "layers": [
+        { "line": [[-1.1, 0.3], [-0.2, 0.1], [0.4, -0.2]], "arrow": true,
+          "at": "00-06-600", "dur": 1.6 },
+        { "pin": "HOUSTON", "x": 0.4, "y": -0.2, "at": "00-08-200" } ] }
+  ],
+  "transitions": [ { "after": "00-06-100", "transition": "paper-tear" } ]
+}</pre></div>
+    <p class="muted">Times are written like the file names. Positions run from -1 (left, top) to 1 (right, bottom). Names like <code>barrel</code> and <code>map-world</code> are pictures named by a word in your media folder.</p>
+  </article>
+
+  <section style="padding-top:24px">
+    <h2 class="h1" id="rules">The full rules</h2>
+    <p class="lede">Every rule and every name AutoCapCut accepts, written for a chatbot. They come straight from the app, so they always match the current version.</p>
+    <div class="toolbar">
+      <button class="btn btn-metal" type="button" data-copy-from="rulesText">Copy the rules</button>
+      <a class="btn btn-ghost" href="assets/edit-file-rules.txt" download="AUTOCAPCUT_EDIT_FILE_RULES.txt">Download .txt</a>
+    </div>
+    <div class="codebox">
+<!-- @rules -->
+<pre id="rulesText" class="rules">AUTOCAPCUT EDIT FILE RULES (edit file version 4)
+=====================================================================
+For a chatbot (ChatGPT, Claude, Gemini, free plans too). Paste this whole
+file, or attach it, then send your scene file or say what to change.
+You, the chatbot: read every rule below, then write or fix an edit file
+that follows them. Reply with the edit file only (see 12).
+
+---------------------------------------------------------------------
+1. WHAT THE EDIT FILE DOES
+---------------------------------------------------------------------
+AutoCapCut builds a CapCut timeline from a folder of images:
+- TIMELINE PICTURES are named by their start time: 00-04-289.png
+  starts at 0 min 4.289 s and runs until the next one starts. A
+  timeline picture can also be a video clip (00-04-289.mp4): it is
+  used over a picture with the same time and sped up or slowed down
+  to fill its slot. A shot's &quot;bg&quot; names it the same way (&quot;00-04-289&quot;).
+- NAMED PICTURES are named by a word: barrel.png, paper.png. The edit
+  file uses them in two ways:
+  - as a CUT-OUT placed on a shot (&quot;cutout&quot;: &quot;barrel&quot;): made on a flat
+    bright green background, AutoCapCut cuts it out;
+  - as a whole shot's picture (&quot;image&quot;: &quot;paper&quot;): many shots can show it.
+The edit file is JSON. It says, for each shot, how the camera moves and
+what appears on top of the picture, when, and with what sound. AutoCapCut
+draws all text, numbers, bars, routes, pins and circles itself.
+Names in the edit file are written without &quot;.png&quot;.
+
+---------------------------------------------------------------------
+2. SHAPE, TIMES, POSITIONS
+---------------------------------------------------------------------
+{
+  &quot;version&quot;: 4,
+  &quot;look&quot;:  { &quot;style&quot;: &quot;paper&quot;, &quot;grain&quot;: true },
+  &quot;sound&quot;: { &quot;pops&quot;: true, &quot;whooshes&quot;: true },
+  &quot;scenes&quot;: [ one entry per shot ],
+  &quot;transitions&quot;: [ { &quot;after&quot;: &quot;00-04-289&quot;, &quot;transition&quot;: &quot;paper-wipe&quot; } ]
+}
+
+TIMES are written like the file names: &quot;00-06-100&quot; (minutes-seconds-
+milliseconds). Every time must be inside its own shot: from the shot's
+&quot;bg&quot; time up to the next shot's &quot;bg&quot; time.
+
+POSITIONS: x from -1 (left edge) to 1 (right edge), y from -1 (top edge)
+to 1 (bottom edge). x and y are always the CENTRE of the item. Values
+beyond 1 are off screen (used to start a route or a walk off screen).
+
+---------------------------------------------------------------------
+3. A SHOT (one entry of &quot;scenes&quot;)
+---------------------------------------------------------------------
+{ &quot;bg&quot;: &quot;00-04-289&quot;, &quot;image&quot;: &quot;paper&quot;,
+  &quot;camera&quot;: { &quot;move&quot;: &quot;push-in&quot;, &quot;amount&quot;: 0.1 },
+  &quot;layers&quot;: [ ... back to front ... ],
+  &quot;sfx&quot;: [ { &quot;sound&quot;: &quot;boom&quot;, &quot;at&quot;: &quot;00-06-000&quot; } ],
+  &quot;overlay&quot;: &quot;vhs&quot; }
+
+bg      the shot's start time = the name of its timeline picture
+        (required).
+image   optional: show a named picture (paper, map-world) instead of a
+        timeline picture of its own. Many shots can use the same picture.
+camera  move, one of:
+          still, push-in, pull-out, pan-left, pan-right, tilt-up,
+          tilt-down, drift
+        amount 0.04 to 0.3 (how far it moves). Places 0.1 to 0.2, maps
+        0.06 to 0.1, boards and charts still or drift 0.04.
+layers  everything on top of the picture, drawn in list order (the first
+        is at the back).
+sfx     optional sounds at any moment of the shot.
+overlay optional overlay (or a list) on this shot only, for example
+        &quot;vhs&quot; on a flashback. See 6.
+
+---------------------------------------------------------------------
+4. CUT-OUTS (layers with &quot;cutout&quot;)
+---------------------------------------------------------------------
+A thing placed on the shot:
+{ &quot;cutout&quot;: &quot;barrel&quot;, &quot;sticker&quot;: true, &quot;x&quot;: 0.5, &quot;y&quot;: 0.1, &quot;width&quot;: 0.2,
+  &quot;rotate&quot;: 3, &quot;enter&quot;: &quot;pop&quot;, &quot;at&quot;: &quot;00-05-200&quot;, &quot;sound&quot;: &quot;thud&quot; }
+
+A person standing on the ground, who changes pose:
+{ &quot;cutout&quot;: &quot;captain-idle&quot;, &quot;x&quot;: -0.35, &quot;height&quot;: 0.7, &quot;enter&quot;: &quot;fade&quot;,
+  &quot;idle&quot;: &quot;breathe&quot;,
+  &quot;poses&quot;: [ { &quot;cutout&quot;: &quot;captain-point&quot;, &quot;at&quot;: &quot;00-06-100&quot; } ] }
+
+cutout   the picture's name, or a list of names that take turns
+         (running, cheering) every &quot;every&quot; seconds (default 0.25).
+         &quot;cast&quot; is the older name for &quot;cutout&quot; and works the same.
+at/until when it appears / leaves (default: shot start / shot end).
+x, y     centre. Without &quot;y&quot; a cut-out stands on &quot;ground&quot; (0 top ... 1
+         bottom, default 0.92) and &quot;height&quot; sets its size (share of the
+         screen height, default 0.6).
+width    size as a share of the screen width (small thing 0.15 to 0.22,
+         main thing 0.3 to 0.45, ship or truck 0.4 to 0.6).
+rotate   degrees, -8 to 8.
+sticker  true = framed in the style's sticker look. A look name picks one:
+         outline, polaroid, tape, corners, shadow.
+depth    front (default), mid (80 % size), back (60 % size).
+flip     true mirrors it.
+enter    cut, fade, pop, slide-left, slide-right, rise. exit: cut, fade.
+idle     none, bob, breathe, sway, shake, jitter
+         (bob = float, breathe = calm, sway = gentle, shake = fear or
+         anger, jitter = cheering crowd).
+move     glide to a new spot: { &quot;to&quot;: [0.3, -0.2], &quot;at&quot;: &quot;...&quot;, &quot;dur&quot;: 1.2 }
+path     walk or run across: { &quot;move&quot;: &quot;walk&quot;, &quot;from&quot;: -1.3, &quot;to&quot;: -0.4,
+         &quot;at&quot;: &quot;...&quot;, &quot;dur&quot;: 2 } (x only; use &quot;ground&quot;, not &quot;y&quot;).
+poses    switch picture: [ { &quot;cutout&quot;: &quot;captain-point&quot;, &quot;at&quot;: &quot;...&quot; } ]
+react    { &quot;move&quot;: &quot;hop&quot; or &quot;recoil&quot;, &quot;at&quot;: &quot;...&quot; }
+shadow   true = soft shadow under the feet.
+sound    a sound name, played when it appears (&quot;none&quot; = silent).
+
+---------------------------------------------------------------------
+5. DRAWN ITEMS (also in &quot;layers&quot;)
+---------------------------------------------------------------------
+Every item takes: &quot;at&quot;, &quot;until&quot;, &quot;x&quot;, &quot;y&quot;, &quot;rotate&quot;, &quot;enter&quot;, &quot;exit&quot;,
+&quot;move&quot; (a glide, as above), &quot;sound&quot;, &quot;color&quot;.
+
+TEXT     { &quot;text&quot;: &quot;Ships were loaded BY HAND&quot;, &quot;style&quot;: &quot;caption&quot;,
+           &quot;x&quot;: 0, &quot;y&quot;: 0.78, &quot;enter&quot;: &quot;type&quot;, &quot;at&quot;: &quot;...&quot;,
+           &quot;mark&quot;: { &quot;words&quot;: &quot;BY HAND&quot;, &quot;at&quot;: &quot;...&quot; } }
+         style: title, caption, label, big, note
+         (title = heading, caption = a line on a card, label = small
+         tag, big = one huge word or number, note = small side line).
+         mark = highlight words, underline = underline words:
+         { &quot;words&quot;: &quot;...&quot;, &quot;at&quot;: &quot;...&quot; }. The words must be copied
+         exactly from the text (same capitals).
+         box = the card behind the text, to change it for one item:
+           paper, marker, accent, none, shade, strip, tag, stamp, tape,
+           clip, bar, block
+COUNTER  { &quot;count&quot;: [0, 5.83], &quot;decimals&quot;: 2, &quot;before&quot;: &quot;$&quot;, &quot;after&quot;: &quot;&quot;,
+           &quot;x&quot;: 0.5, &quot;y&quot;: -0.1, &quot;at&quot;: &quot;...&quot;, &quot;dur&quot;: 1.5 }
+         a number that rolls from the first value to the second.
+         decimals 0 to 3. style as for text (default big).
+BAR      { &quot;bar&quot;: 1.0, &quot;length&quot;: 0.6, &quot;thick&quot;: 0.1, &quot;x&quot;: -0.8, &quot;y&quot;: 0.3,
+           &quot;at&quot;: &quot;...&quot;, &quot;dur&quot;: 1.2 }
+         x = the bar's LEFT end, length = share of the screen width,
+         bar = filled share 0 to 1. Two bars compare: the smaller value
+         gets bar = small / big.
+LINE     { &quot;line&quot;: [[0.6, -1.1], [0.62, 0.2], [-0.9, 0.2]], &quot;arrow&quot;: true,
+           &quot;at&quot;: &quot;...&quot;, &quot;dur&quot;: 1.6 }
+         a route that draws itself through the points in order.
+         &quot;dashed&quot;: false makes the paper style's route solid.
+PIN      { &quot;pin&quot;: &quot;HOUSTON&quot;, &quot;x&quot;: -0.8, &quot;y&quot;: 0.2, &quot;side&quot;: &quot;right&quot;, &quot;at&quot;: &quot;...&quot; }
+         a map pin with its name; side = where the name sits (right or
+         left; it moves to the other side by itself if it would leave
+         the picture).
+CIRCLE   { &quot;circle&quot;: [0.1, 0.4, 0.3, 0.15], &quot;at&quot;: &quot;...&quot;, &quot;dur&quot;: 0.45 }
+         centre x, centre y, half width, half height; draws itself
+         around something.
+
+enter    cut, pop, fade, rise, slide-left, slide-right
+         type (text only: letters appear one by one).
+         Default: type for captions, pop for the rest.
+exit     cut (default) or fade.
+color    ink, accent, teal, navy, white,
+         marker (default: the style's own).
+pinned   pins, lines and circles follow a moving camera by themselves;
+         &quot;pinned&quot;: false keeps one still on the screen.
+dur      how long a counter, bar, line or circle takes to draw.
+         Defaults: counter 1.5, bar 1.2, line 1.6, circle 0.45 seconds.
+
+---------------------------------------------------------------------
+6. LOOK (one style for the whole video)
+---------------------------------------------------------------------
+&quot;look&quot;: { &quot;style&quot;: &quot;&lt;name&gt;&quot;, &quot;overlay&quot;: [&quot;film-grain&quot;, &quot;vignette&quot;] }
+The style changes how every drawn item looks: fonts, the card behind
+captions and labels, highlights, underlines, pins, routes, circles,
+bars and sticker frames. The edit file stays the same.
+paper:
+  Paper collage explainer: cream paper cards, yellow marker, dashed red
+  routes.
+  Sticker look: outline. Transitions that suit it: paper-wipe,
+  paper-tear, color-wipe, stripes, iris. Overlays that suit it: grain,
+  paper, halftone.
+
+case-file:
+  True crime case file: typewriter text on paper strips, evidence tags,
+  red stamps, push pins and red string.
+  Sticker look: polaroid. Transitions that suit it: flash, glitch,
+  static, cinema-bars, dip. Overlays that suit it: film-grain, vignette,
+  dust, viewfinder.
+
+hand-drawn:
+  Hand-drawn map explainer: marker handwriting, scribbled highlights and
+  circles, drawn arrows, X marks.
+  Sticker look: tape. Transitions that suit it: ink-bleed, paper-tear,
+  paper-wipe, iris. Overlays that suit it: paper, grain.
+
+archive:
+  History archive: newspaper-clipping captions, old serif headlines,
+  typewriter labels, photo corners.
+  Sticker look: corners. Transitions that suit it: film-burn, film-roll,
+  static, ink-bleed, dip. Overlays that suit it: old-film, burned-edges,
+  dust, vhs.
+
+newsroom:
+  Modern newsroom: bold lower-third bars, red highlight blocks, square
+  map markers, solid arrows.
+  Sticker look: shadow. Transitions that suit it: color-wipe, stripes,
+  glitch, flash. Overlays that suit it: scanlines, vignette.
+
+cinematic:
+  Cinematic streaming documentary: thin white spaced-out text with no
+  cards, slow fades, thin lines.
+  Sticker look: shadow. Transitions that suit it: dip, light-leak,
+  cinema-bars, film-burn. Overlays that suit it: letterbox, film-grain,
+  particles, light-leak.
+
+OVERLAYS are textures laid over the picture: on the whole video with
+look.overlay, or on one shot with the shot's &quot;overlay&quot;. One name or a
+list. Moving ones play a short loop. Use one or two at a time.
+&quot;grain&quot;: true in look is the same as the grain overlay.
+grain         Light paper grain that does not move.
+film-grain    Moving film grain, like footage shot on film. Moves.
+paper         Paper texture: fibres, soft folds and slightly darker
+              edges.
+halftone      A fine printed dot screen, like a magazine page.
+dust          Old film dust: specks and hairs that jump from frame to
+              frame. Moves.
+old-film      Old film: flicker, scratches, dust and dark corners.
+              Moves.
+scanlines     Fine dark lines across the picture, like an old TV screen.
+vhs           VHS tape: scanlines, a rolling tracking band, colour
+              streaks and a noisy bottom edge. Moves.
+light-leak    Soft warm light drifting slowly in from the edges. Moves.
+particles     Dust floating slowly in the light, for calm cinematic
+              shots. Moves.
+vignette      Darker corners that pull the eye to the middle.
+burned-edges  Dark burnt, uneven edges, like an old photo or document.
+letterbox     Black cinema bars at the top and bottom (2.39:1).
+viewfinder    A camera viewfinder: corner marks, a blinking REC light
+              and a battery, for found-footage and true crime. Moves.
+
+---------------------------------------------------------------------
+7. SOUND
+---------------------------------------------------------------------
+&quot;sound&quot;: { &quot;pops&quot;: true, &quot;whooshes&quot;: true, &quot;typing&quot;: true,
+           &quot;music&quot;: &quot;music.mp3&quot;, &quot;music_volume&quot;: 0.15 }
+pops      every item that pops in makes a pop.
+whooshes  every drawn transition plays its own sound.
+typing    a typing sound under captions that type on.
+music     a file in the media folder, played from the start, quietly.
+
+Named sounds (&quot;sound&quot;: &quot;&lt;name&gt;&quot; on an item or cut-out, or in a shot's
+&quot;sfx&quot; list) always play, with or without the block above:
+pop        A short bubbly pop. Default for anything that pops in.
+whoosh     Air rushing past. Default for the paper wipe.
+swoosh     A quick, bright swish. Good for slides and colour wipes.
+click      A crisp UI click. For labels, buttons, small reveals.
+tick       One clock tick. For timers or a single step.
+blip       A rising digital blip. Good for map pins and dots.
+typing     Keyboard typing. Plays while a caption types on.
+counter    Fast ticks that speed up. Plays while a number counts.
+ding       A clear bell. For a highlight, a right answer, a key fact.
+coin       A two-note coin chime. For money, prices, savings.
+thud       A soft low thump. For something heavy landing.
+boom       A deep cinematic hit. For a big reveal or a dramatic cut.
+riser      A rising build-up that ends on its moment. Before a reveal.
+rip        Paper tearing. Default for the paper-tear transition.
+shutter    A camera shutter. Default for the flash transition; for
+           photos.
+marker     A marker squeaking across paper. For highlights and
+           underlines.
+scribble   A pencil scribbling. For a hand-drawn circle or line.
+stamp      A rubber stamp slapping down. For a label or a verdict.
+static     Old TV static. Default for the static transition.
+glitch     A digital stutter and buzz. Default for the glitch
+           transition.
+projector  An old film projector rattling. Default for the film-roll
+           transition.
+shimmer    An airy rising sparkle. Default for the light-leak
+           transition.
+splat      A wet ink splat. Default for the ink-bleed transition.
+
+OWN SOUNDS: the user can put audio files (wav, mp3, m4a) in a folder
+named &quot;sounds&quot; inside the media folder. Each is named by its file name
+without the ending: crowd-cheer.mp3 is &quot;sound&quot;: &quot;crowd-cheer&quot;. Use only
+the own sound names the user gives you. A file with a built-in name
+(pop.wav) replaces that sound, also where AutoCapCut plays it by itself.
+
+---------------------------------------------------------------------
+8. TRANSITIONS (between shots)
+---------------------------------------------------------------------
+{ &quot;after&quot;: &quot;&lt;bg of the shot before the cut&gt;&quot;, &quot;transition&quot;: &quot;&lt;name&gt;&quot;,
+  &quot;sound&quot;: &quot;&lt;name or none&gt;&quot;, &quot;duration&quot;: 0.5 }
+sound and duration are optional (duration 0.2 to 1.5 seconds).
+AutoCapCut draws these, nothing to download:
+paper-wipe   A paper sheet slides across with a yellow edge. (0.4 s,
+             sound: whoosh)
+paper-tear   A torn paper sheet sweeps across. (0.5 s, sound: rip)
+color-wipe   A slanted red panel with a navy stripe swipes across. (0.45
+             s, sound: swoosh)
+stripes      Six coloured bands sweep in one after another, then out.
+             (0.5 s, sound: swoosh)
+iris         A circle closes on the middle, then opens on the next shot.
+             (0.6 s, sound: swoosh)
+flash        A bright camera flash. (0.3 s, sound: shutter)
+dip          A fade through dark ink and back. (0.6 s, sound: none)
+film-burn    Orange film burn blooms to white, then clears on the next
+             shot. History and archive films. (0.6 s, sound: whoosh)
+light-leak   Soft warm light washes across. Memories, travel, calm
+             turns. (0.7 s, sound: shimmer)
+glitch       Torn colour slices and digital noise. Tech, hacking, crime.
+             (0.4 s, sound: glitch)
+static       Old TV snow with a rolling bar. Archive footage, the 80s
+             and 90s. (0.4 s, sound: static)
+film-roll    A strip of film rolls past with its sprocket holes. Old
+             footage, flashbacks. (0.6 s, sound: projector)
+ink-bleed    Ink blots spread until they meet, then shrink away.
+             Hand-drawn and history films. (0.7 s, sound: splat)
+cinema-bars  Black bars close from top and bottom, then open. Dramatic
+             chapter changes. (0.6 s, sound: thud)
+
+Any other name (for example &quot;Mix&quot; or &quot;Black Fade&quot;) is a CapCut
+transition and works only if it is downloaded in CapCut.
+
+---------------------------------------------------------------------
+9. HOW TO MAKE A GOOD EDIT
+---------------------------------------------------------------------
+- Something new on almost every line of narration, on the word that
+  names it: a thing pops in, a word is highlighted, a number rolls, a
+  route draws, a pin drops.
+- Say it, show it: a named thing becomes a cut-out, a number becomes a
+  counter, two amounts become two bars, a place becomes a pin, a journey
+  becomes a route.
+- Key words only on screen: at most 8 words per text, at most 3 texts
+  per shot. Highlight the one or two words that matter as they are said.
+- Never show a fact, name, number or date the narrator does not say.
+- At most 6 items on screen at once.
+- A transition after most shots; none (a plain cut) between two shots
+  that belong together. Use the style's usual transition most of the
+  time and the others for a change of chapter.
+- Sounds: at most one named sound every few seconds, only where it helps
+  a moment (stamp on a big label, counter on a rolling number, coin on
+  money, ding on the key fact, boom on a big reveal with riser just
+  before it, marker on a highlight, scribble on a circle, thud on a
+  heavy thing landing).
+- Word times: a scene file gives only line start times. To time a word:
+  line start + (words before it / words in the line) x line length,
+  rounded to 0.1 s.
+
+---------------------------------------------------------------------
+10. LAYOUT
+---------------------------------------------------------------------
+- Title at the top: y -0.75. Caption at the bottom: y 0.78.
+- Things in the middle band: y -0.35 to 0.45. Two things at x -0.5 and
+  0.5; three at -0.6, 0, 0.6.
+- A label sits just under its thing (thing y + half its height + 0.08).
+- Two items never overlap, unless one is the label of the other.
+- Keep the bottom-right corner (x above 0.75 and y above 0.6) empty:
+  AutoCapCut crops the right edge of every picture a little.
+
+---------------------------------------------------------------------
+11. CHECK BEFORE YOU REPLY
+---------------------------------------------------------------------
+- Valid JSON: double quotes, no comments, no trailing commas.
+- &quot;version&quot;: 4. Every shot has &quot;bg&quot;. Every time is inside its shot.
+- Every name (cutout, image, style, sound, transition, enter, idle,
+  camera move) is spelled exactly as in these rules.
+- Every cut-out and picture name is one the user has (or one you wrote a
+  prompt for).
+- mark and underline words are copied exactly from their text.
+AutoCapCut skips anything it cannot use and lists it in its Edit tab
+(Missing / Skipped), so a mistake never breaks the build: fix what it
+lists and load the file again.
+
+---------------------------------------------------------------------
+12. YOUR REPLY
+---------------------------------------------------------------------
+One json code block with the whole edit file, each layer item on ONE
+line. Nothing else, unless the user asked a question.
+
+---------------------------------------------------------------------
+13. EXAMPLE (two shots)
+---------------------------------------------------------------------
+{
+  &quot;version&quot;: 4,
+  &quot;look&quot;: {&quot;style&quot;: &quot;paper&quot;, &quot;grain&quot;: true},
+  &quot;sound&quot;: {&quot;pops&quot;: true, &quot;whooshes&quot;: true},
+  &quot;scenes&quot;: [
+    { &quot;bg&quot;: &quot;00-00-000&quot;, &quot;camera&quot;: {&quot;move&quot;: &quot;push-in&quot;, &quot;amount&quot;: 0.08},
+      &quot;layers&quot;: [
+        {&quot;pin&quot;: &quot;NEWARK&quot;, &quot;x&quot;: 0.25, &quot;y&quot;: -0.2, &quot;side&quot;: &quot;right&quot;, &quot;at&quot;: &quot;00-01-200&quot;},
+        {&quot;pin&quot;: &quot;HOUSTON&quot;, &quot;x&quot;: -0.45, &quot;y&quot;: 0.3, &quot;side&quot;: &quot;left&quot;, &quot;at&quot;: &quot;00-02-600&quot;},
+        {&quot;line&quot;: [[0.25,-0.2],[-0.1,0.2],[-0.45,0.3]], &quot;arrow&quot;: true, &quot;at&quot;: &quot;00-03-000&quot;, &quot;dur&quot;: 1.6},
+        {&quot;text&quot;: &quot;The first container ship, 1956&quot;, &quot;style&quot;: &quot;caption&quot;, &quot;y&quot;: 0.78, &quot;at&quot;: &quot;00-00-300&quot;, &quot;mark&quot;: {&quot;words&quot;: &quot;1956&quot;, &quot;at&quot;: &quot;00-04-200&quot;}}
+      ]
+    },
+    { &quot;bg&quot;: &quot;00-05-400&quot;, &quot;image&quot;: &quot;paper&quot;, &quot;camera&quot;: {&quot;move&quot;: &quot;still&quot;},
+      &quot;layers&quot;: [
+        {&quot;cutout&quot;: &quot;crate&quot;, &quot;sticker&quot;: true, &quot;x&quot;: -0.5, &quot;y&quot;: 0.05, &quot;width&quot;: 0.22, &quot;rotate&quot;: -3, &quot;enter&quot;: &quot;pop&quot;, &quot;at&quot;: &quot;00-05-700&quot;, &quot;sound&quot;: &quot;thud&quot;},
+        {&quot;count&quot;: [0,5.83], &quot;decimals&quot;: 2, &quot;before&quot;: &quot;$&quot;, &quot;x&quot;: 0.5, &quot;y&quot;: 0, &quot;at&quot;: &quot;00-06-800&quot;, &quot;dur&quot;: 1.5, &quot;sound&quot;: &quot;counter&quot;},
+        {&quot;text&quot;: &quot;per ton, by hand&quot;, &quot;style&quot;: &quot;label&quot;, &quot;x&quot;: 0.5, &quot;y&quot;: 0.3, &quot;at&quot;: &quot;00-08-000&quot;}
+      ],
+      &quot;sfx&quot;: [{&quot;sound&quot;: &quot;ding&quot;, &quot;at&quot;: &quot;00-09-200&quot;}]
+    }
+  ],
+  &quot;transitions&quot;: [ {&quot;after&quot;: &quot;00-00-000&quot;, &quot;transition&quot;: &quot;paper-wipe&quot;} ]
+}
+</pre>
+<!-- /@rules -->
+    </div>
+  </section>
+</main>
+
+<!-- @footer -->
+<footer class="foot">
+  <div class="wrap foot__row">
+    <nav aria-label="Footer">
+      <a href="guide.html">Guide</a><a href="edit-file.html">Edit file rules</a><a href="sounds.html">Sounds</a>
+      <a href="index.html#pricing">Pricing</a><a href="refund.html">Refund</a><a href="privacy.html">Privacy</a>
+      <a href="index.html#terms">Terms</a><a href="https://discord.gg/5sxVBf3kx8" target="_blank" rel="noopener">Discord</a><a href="mailto:codewithsiddique@gmail.com">Contact</a>
+    </nav>
+    <div class="c">© 2026 TryAIToday AutoCapCut</div>
+  </div>
+  <div class="wrap disc">Not affiliated with, endorsed by, or sponsored by ByteDance, CapCut or Google. CapCut is a trademark of its owner; Google Flow is a trademark of Google LLC.</div>
+</footer>
+<!-- /@footer -->
+<script src="assets/site.js"></script>
+</body>
+</html>
