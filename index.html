@@ -41,7 +41,7 @@
         <a href="#download" class="btn btn-metal">Download</a>
         <a href="#how" class="btn btn-ghost">See how it works</a>
       </div>
-      <div class="platforms">For CapCut desktop on Windows. Mac is coming soon.</div>
+      <div class="platforms">For CapCut desktop on Windows and Mac (Apple silicon).</div>
     </div>
     <div class="stage" aria-hidden="true">
       <div class="app">
@@ -138,12 +138,13 @@
 
   <section id="download" class="wrap">
     <div class="card center" style="max-width:760px;margin:0 auto;padding:36px 28px">
-      <h2 class="h1">Download is coming soon</h2>
-      <p class="lede">AutoCapCut is in its final testing. Join our Discord to hear the moment it is out, and to get help with your first build.</p>
+      <h2 class="h1">Download AutoCapCut</h2>
+      <p class="lede">Version <span data-acc-ver>1.0.0</span>. Free to download: sign in with Google and build your first timelines. Close CapCut before you build.</p>
       <div class="cta" style="justify-content:center;margin-top:22px">
-        <a class="btn btn-metal" href="https://discord.gg/5sxVBf3kx8" target="_blank" rel="noopener">Join the Discord</a>
-        <a class="btn btn-ghost" href="guide.html">Read the guide</a>
+        <a class="btn btn-metal" data-acc-dl="windows" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/v1.0.0/TryAIToday-AutoCapCut-1.0.0.exe">Download for Windows</a>
+        <a class="btn btn-ghost" data-acc-dl="mac" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/v1.0.0/TryAIToday.AutoCapCut-1.0.0-arm64.dmg">Download for Mac</a>
       </div>
+      <p class="platforms">Mac: Apple silicon (M1 or newer). The app isn't signed by Apple yet: the first time, right-click it and choose Open. · <a href="https://github.com/codewithsiddique-04/autocapcut-releases/releases" target="_blank" rel="noopener" class="inlink">All versions</a> · <a href="https://discord.gg/5sxVBf3kx8" target="_blank" rel="noopener" class="inlink">Help on Discord</a></p>
     </div>
   </section>
 
@@ -186,5 +187,19 @@
 <!-- /@footer -->
 <script src="assets/site.js"></script>
 <script src="assets/tryaitoday-store.js" defer></script>
+<script>
+  // Download buttons follow the newest release (latest.json in the releases repo); the links above are the fallback.
+  fetch("https://raw.githubusercontent.com/codewithsiddique-04/autocapcut-releases/main/latest.json", { cache: "no-store" })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((m) => {
+      if (!m || !m.version) return;
+      for (const os of ["windows", "mac"]) {
+        const a = document.querySelector(`[data-acc-dl="${os}"]`);
+        if (a && /^https:\/\/github\.com\/codewithsiddique-04\/autocapcut-releases\//.test(m[os] || "")) a.href = m[os];
+      }
+      document.querySelectorAll("[data-acc-ver]").forEach((e) => { e.textContent = String(m.version).slice(0, 20); });
+    })
+    .catch(() => {});
+</script>
 </body>
 </html>
