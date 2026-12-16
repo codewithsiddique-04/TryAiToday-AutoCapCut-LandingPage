@@ -129,6 +129,7 @@
           <li>Lifetime in <a href="https://chromewebstore.google.com/detail/bcmmekkamenpjoogmegiffgemlgikbgf" target="_blank" rel="noopener" class="inlink">Flow Automator</a>, the Chrome extension that makes the pictures and videos</li>
           <li>One Google account unlocks both</li>
           <li>All future updates of both apps</li>
+          <li><b>Free:</b> the <a href="#claude" class="inlink">TryAIToday Claude Connector</a>, so Claude on claude.ai runs both apps for you</li>
         </ul>
         <button type="button" class="btn btn-metal" data-store-bundle="flow-autocapcut">Get the bundle</button>
         <div class="fine">Sign in with Google, then pay on Dodo Payments' secure checkout.</div>
@@ -136,13 +137,29 @@
     </div>
   </section>
 
+  <section id="claude" class="wrap">
+    <h2 class="h1 center">Use it with Claude</h2>
+    <p class="lede center">Let Claude on claude.ai do the clicking: turn your voiceover into words and scene files, make the project, write and check the edit file, and build the timeline, while you watch.</p>
+    <div class="steps">
+      <div class="step"><h3>Run the connector</h3><p>Download the TryAIToday Claude Connector, unzip it and double-click <span class="mono">Start-Claude-Connector</span>. The first time, a setup page walks you through a free ngrok account.</p></div>
+      <div class="step"><h3>Add it to Claude</h3><p>On claude.ai, add a custom connector named TryAIToday with the URL the setup page gives you. One connector works for AutoCapCut and Flow Automator.</p></div>
+      <div class="step"><h3>Open AutoCapCut</h3><p>AutoCapCut 1.0.1 or newer connects by itself and shows a Claude badge. The first time Claude uses a folder, you click Allow.</p></div>
+      <div class="step"><h3>Ask Claude</h3><p>For example: <i>"Make the words and scene files from my voiceover, then make a CapCut project with my pictures folder and build the timeline."</i></p></div>
+    </div>
+    <div class="cta" style="justify-content:center;margin-top:22px">
+      <a class="btn btn-metal" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/connector-v1.0.0/TryAIToday-Claude-Connector-windows-v1.0.0.zip">Connector for Windows</a>
+      <a class="btn btn-ghost" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/connector-v1.0.0/TryAIToday-Claude-Connector-mac-v1.0.0.zip">Connector for Mac</a>
+    </div>
+    <p class="platforms center">Your files stay on your computer: Claude sends AutoCapCut instructions, and AutoCapCut does the work. Sign-in and free edit-file builds work exactly as in the app.</p>
+  </section>
+
   <section id="download" class="wrap">
     <div class="card center" style="max-width:760px;margin:0 auto;padding:36px 28px">
       <h2 class="h1">Download AutoCapCut</h2>
-      <p class="lede">Version <span data-acc-ver>1.0.0</span>. Free to download: sign in with Google and build your first timelines. Close CapCut before you build.</p>
+      <p class="lede">Version <span data-acc-ver>1.0.1</span>. Free to download: sign in with Google and build your first timelines. Close CapCut before you build.</p>
       <div class="cta" style="justify-content:center;margin-top:22px">
-        <a class="btn btn-metal" data-acc-dl="windows" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/v1.0.0/TryAIToday-AutoCapCut-1.0.0.exe">Download for Windows</a>
-        <a class="btn btn-ghost" data-acc-dl="mac" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/v1.0.0/TryAIToday.AutoCapCut-1.0.0-arm64.dmg">Download for Mac</a>
+        <a class="btn btn-metal" data-acc-dl="windows" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/v1.0.1/TryAIToday-AutoCapCut-1.0.1.exe">Download for Windows</a>
+        <a class="btn btn-ghost" data-acc-dl="mac" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/v1.0.1/TryAIToday.AutoCapCut-1.0.1-arm64.dmg">Download for Mac</a>
       </div>
       <p class="platforms">Mac: Apple silicon (M1 or newer). The app isn't signed by Apple yet: the first time, right-click it and choose Open. · <a href="https://github.com/codewithsiddique-04/autocapcut-releases/releases" target="_blank" rel="noopener" class="inlink">All versions</a> · <a href="https://discord.gg/5sxVBf3kx8" target="_blank" rel="noopener" class="inlink">Help on Discord</a></p>
     </div>
@@ -157,6 +174,7 @@
       <details><summary>Does CapCut need to be closed?</summary><p>Yes. CapCut has no way to receive edits while it is open, so AutoCapCut edits the project while CapCut is closed, then you open it again and the timeline is there.</p></details>
       <details><summary>Are my files uploaded anywhere?</summary><p>No. Everything happens on your computer. AutoCapCut only talks to our server to sign you in and to count free edit-file builds.</p></details>
       <details><summary>What is an edit file?</summary><p>A small text file that describes the documentary layers of each scene: which captions appear, which cut-outs move in, where map pins go, which sounds play. You don't have to write it by hand: paste our <a href="edit-file.html">edit file rules</a> and your scene lines into a chatbot.</p></details>
+      <details><summary>Can Claude use AutoCapCut for me?</summary><p>Yes. Run the <a href="#claude">TryAIToday Claude Connector</a>, add it to claude.ai once, and keep AutoCapCut open. Claude can then make words.json and the scene files from your voiceover (in 99 languages; the first time, AutoCapCut downloads a speech model of about 250 MB, and another for languages other than English), list your projects, make a new one, join and check your edit files and build the timeline. It asks you before it uses a folder for the first time, and CapCut must be closed while it builds.</p></details>
       <details><summary>Is it a subscription?</summary><p>No. Building without an edit file is free, and each computer gets 3 free builds with an edit file. Lifetime is a single $7 payment, with no recurring charges.</p></details>
       <details><summary>Can I get a refund?</summary><p>Yes, within 20 days of purchase if AutoCapCut doesn't work for you and we can't fix it. See the <a href="refund.html">refund policy</a>.</p></details>
     </div>
