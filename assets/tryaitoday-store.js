@@ -18,13 +18,24 @@
     "flow-automator": { url: "https://chromewebstore.google.com/detail/bcmmekkamenpjoogmegiffgemlgikbgf", where: "the Chrome Web Store" },
     "autocapcut": { url: "https://codewithsiddique-04.github.io/TryAiToday-AutoCapCut-LandingPage/#download", where: "the AutoCapCut website" },
   };
+  // Free extras that come with a bundle. The Claude Connector's download and setup steps are in
+  // the page's own #claude section when it has one, else on the AutoCapCut website.
+  const EXTRAS = {
+    "claude-connector": { label: "Get the free Claude Connector", url: "https://codewithsiddique-04.github.io/TryAiToday-AutoCapCut-LandingPage/#claude", section: "claude" },
+  };
   const BUNDLES = {
-    "flow-autocapcut": { name: "TryAIToday Bundle", price: "$12", apps: ["flow-automator", "autocapcut"] },
+    "flow-autocapcut": { name: "TryAIToday Bundle", price: "$12", apps: ["flow-automator", "autocapcut"], extras: ["claude-connector"] },
   };
 
-  // "Get Flow Automator from the Chrome Web Store", one line per app with a link.
-  const getLinks = (ids) => ids.filter((a) => APP_LINKS[a]).map((a) =>
-    `<a class="get" href="${APP_LINKS[a].url}" target="_blank" rel="noopener">Get ${APP_NAMES[a] || a} ↗</a>`).join("");
+  // "Get Flow Automator ↗", one link per app, then the bundle's free extras.
+  const extraLink = (x) => {
+    const e = EXTRAS[x];
+    if (!e) return "";
+    if (e.section && document.getElementById(e.section)) return `<a class="get free" href="#${e.section}" data-close>${e.label} →</a>`;
+    return `<a class="get free" href="${e.url}" target="_blank" rel="noopener">${e.label} ↗</a>`;
+  };
+  const getLinks = (ids, extras = []) => ids.filter((a) => APP_LINKS[a]).map((a) =>
+    `<a class="get" href="${APP_LINKS[a].url}" target="_blank" rel="noopener">Get ${APP_NAMES[a] || a} ↗</a>`).join("") + extras.map(extraLink).join("");
 
   const names = (ids) => {
     const n = ids.map((a) => APP_NAMES[a] || a);
@@ -54,7 +65,9 @@
 .tat-store .ok.other:hover{color:var(--silver-bright,#f6f7f9)}
 .tat-store .gets{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;margin:-4px 0 14px}
 .tat-store .get{font-size:13px;font-weight:700;color:var(--silver-bright,#f6f7f9);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--muted-dim,#6b6b74)}
-.tat-store .get:hover{text-decoration-color:var(--silver-bright,#f6f7f9)}`;
+.tat-store .get:hover{text-decoration-color:var(--silver-bright,#f6f7f9)}
+.tat-store .get.free{flex-basis:100%;color:#9fd8b4;text-decoration-color:rgba(159,216,180,.5)}
+.tat-store .get.free:hover{text-decoration-color:#9fd8b4}`;
 
   let dialog, gsiLoading, current;
 
@@ -76,6 +89,7 @@
     const d = ensureDialog();
     d.querySelector("#tat-store-title").textContent = title;
     d.querySelector(".body").innerHTML = bodyHtml;
+    d.querySelectorAll("[data-close]").forEach((a) => a.addEventListener("click", () => d.close())); // a link to this page's own section
     if (!d.open) d.showModal();
     return d;
   }
@@ -141,7 +155,7 @@
     const d = show(`Get the ${b.name}`, `
       <p>Sign in with the Google account you use in <b>${names(b.apps)}</b>. Lifetime unlocks in each app for that account.</p>
       <p style="margin:-4px 0 6px;font-size:12.5px">Don't have them yet? Install them before or after paying:</p>
-      <div class="gets">${getLinks(b.apps)}</div>
+      <div class="gets">${getLinks(b.apps, b.extras)}</div>
       <div class="gbtn"></div>
       <div class="msg" role="status" aria-live="polite"></div>
       <div class="fine">Then pay ${b.price} once on Dodo Payments' secure checkout.</div>`);
@@ -155,17 +169,20 @@
     }
   }
 
-  // Back from Dodo: ?payment_id=…&status=…
+  // Back from Dodo: ?payment_id=…&status=…, only for a bundle checkout started
+  // on this page (the site's other checkouts may return here too).
   function showReturn() {
     const q = new URLSearchParams(location.search);
     const status = q.get("status");
-    if (!q.get("payment_id") || !status) return;
+    const started = sessionBundle();
+    if (!q.get("payment_id") || !status || !BUNDLES[started]) return;
+    try { sessionStorage.removeItem("tatStoreBundle"); } catch { /* storage off */ }
     history.replaceState(null, "", location.pathname + location.hash);
     if (status === "succeeded") {
-      const apps = (BUNDLES[sessionBundle()] || Object.values(BUNDLES)[0]).apps;
+      const { apps, extras } = BUNDLES[started];
       show("Payment received", `<p>Open each app and sign in with the same Google account you used here. Lifetime unlocks in a few seconds.</p>
         <p>Don't have them yet? Install them here:</p>
-        <div class="gets">${getLinks(apps)}</div>
+        <div class="gets">${getLinks(apps, extras)}</div>
         <button type="button" class="ok">OK</button>`);
     } else {
       show("Payment didn't go through", `<p>Nothing was charged. You can try again, with another card if needed.</p>
