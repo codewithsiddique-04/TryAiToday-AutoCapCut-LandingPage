@@ -1,0 +1,128 @@
+{
+ "version": 4,
+ "look": {"style": "newsroom"},
+ "sound": {"pops": true, "whooshes": true},
+ "scenes": [
+  {"bg": "00-00-000", "camera": {"move": "push-in", "amount": 0.06}, "layers": [
+    {"count": [0, 5.0], "decimals": 2, "before": "$", "style": "big", "x": 0.5, "y": -0.3, "at": "00-00-560", "dur": 0.8, "sound": "coin"},
+    {"text": "ONE LATTE", "style": "label", "x": 0.5, "y": -0.62, "enter": "pop", "at": "00-01-640", "sound": "click"},
+    {"text": "Here's where every cent goes", "style": "caption", "x": 0, "y": 0.58, "at": "00-02-640", "mark": {"words": "every cent", "at": "00-03-220"}}
+  ]},
+  {"bg": "00-04-300", "camera": {"move": "push-in", "amount": 0.06}, "layers": [
+    {"text": "LEFT  $5.00", "style": "title", "x": -0.55, "y": -0.84, "at": "00-04-320", "until": "00-07-880", "enter": "cut"},
+    {"count": [5, 3.5], "decimals": 2, "before": "LEFT  $", "style": "title", "x": -0.55, "y": -0.84, "at": "00-07-880", "dur": 0.6, "enter": "cut", "sound": "none"},
+    {"bar": 1.0, "length": 0.237, "thick": 0.07, "color": "accent", "x": -0.8, "y": 0.8, "at": "00-07-880", "dur": 0.6},
+    {"text": "STAFF", "style": "label", "x": 0.5, "y": -0.6, "enter": "pop", "at": "00-05-840", "sound": "click"},
+    {"count": [0, 1.5], "decimals": 2, "before": "$", "style": "big", "x": 0.5, "y": -0.22, "at": "00-07-880", "dur": 0.6, "sound": "coin"},
+    {"text": "The biggest slice: the baristas", "style": "caption", "x": 0, "y": 0.58, "at": "00-04-500", "mark": {"words": "baristas", "at": "00-09-200"}}
+  ]},
+  {"bg": "00-10-200", "camera": {"move": "pan-right", "amount": 0.08}, "layers": [
+    {"text": "LEFT  $3.50", "style": "title", "x": -0.55, "y": -0.84, "at": "00-10-220", "until": "00-10-520", "enter": "cut"},
+    {"count": [3.5, 2.5], "decimals": 2, "before": "LEFT  $", "style": "title", "x": -0.55, "y": -0.84, "at": "00-10-520", "dur": 0.6, "enter": "cut", "sound": "none"},
+    {"bar": 1.0, "length": 0.237, "thick": 0.07, "color": "accent", "x": -0.8, "y": 0.8, "at": "00-10-220", "dur": 0.2},
+    {"bar": 1.0, "length": 0.157, "thick": 0.07, "color": "teal", "x": -0.32, "y": 0.8, "at": "00-10-520", "dur": 0.6},
+    {"text": "RENT", "style": "label", "x": 0.5, "y": -0.74, "enter": "pop", "at": "00-11-420", "sound": "click"},
+    {"text": "POWER", "style": "label", "x": 0.5, "y": -0.6, "enter": "pop", "at": "00-12-200", "sound": "click"},
+    {"text": "WATER", "style": "label", "x": 0.5, "y": -0.46, "enter": "pop", "at": "00-13-100", "sound": "click"},
+    {"count": [0, 1.0], "decimals": 2, "before": "$", "style": "big", "x": 0.5, "y": -0.22, "at": "00-10-520", "dur": 0.6, "sound": "coin"}
+  ]},
+  {"bg": "00-13-900", "camera": {"move": "push-in", "amount": 0.06}, "layers": [
+    {"text": "LEFT  $2.50", "style": "title", "x": -0.55, "y": -0.84, "at": "00-13-920", "until": "00-14-900", "enter": "cut"},
+    {"count": [2.5, 2.1], "decimals": 2, "before": "LEFT  $", "style": "title", "x": -0.55, "y": -0.84, "at": "00-14-900", "dur": 0.6, "enter": "cut", "sound": "none"},
+    {"bar": 1.0, "length": 0.237, "thick": 0.07, "color": "accent", "x": -0.8, "y": 0.8, "at": "00-13-920", "dur": 0.2},
+    {"bar": 1.0, "length": 0.157, "thick": 0.07, "color": "teal", "x": -0.32, "y": 0.8, "at": "00-13-920", "dur": 0.2},
+    {"bar": 1.0, "length": 0.061, "thick": 0.07, "color": "white", "x": 0.0, "y": 0.8, "at": "00-14-900", "dur": 0.6},
+    {"text": "MILK", "style": "label", "x": 0.5, "y": -0.6, "enter": "pop", "at": "00-14-080", "sound": "click"},
+    {"count": [0, 0.4], "decimals": 2, "before": "$", "style": "big", "x": 0.5, "y": -0.22, "at": "00-14-900", "dur": 0.6, "sound": "coin"}
+  ]},
+  {"bg": "00-16-000", "camera": {"move": "push-in", "amount": 0.06}, "layers": [
+    {"text": "LEFT  $2.10", "style": "title", "x": -0.55, "y": -0.84, "at": "00-16-020", "until": "00-18-740", "enter": "cut"},
+    {"count": [2.1, 1.9000000000000001], "decimals": 2, "before": "LEFT  $", "style": "title", "x": -0.55, "y": -0.84, "at": "00-18-740", "dur": 0.6, "enter": "cut", "sound": "none"},
+    {"bar": 1.0, "length": 0.237, "thick": 0.07, "color": "accent", "x": -0.8, "y": 0.8, "at": "00-16-020", "dur": 0.2},
+    {"bar": 1.0, "length": 0.157, "thick": 0.07, "color": "teal", "x": -0.32, "y": 0.8, "at": "00-16-020", "dur": 0.2},
+    {"bar": 1.0, "length": 0.061, "thick": 0.07, "color": "white", "x": 0.0, "y": 0.8, "at": "00-16-020", "dur": 0.2},
+    {"bar": 1.0, "length": 0.029, "thick": 0.07, "color": "navy", "x": 0.128, "y": 0.8, "at": "00-18-740", "dur": 0.6},
+    {"text": "CUP", "style": "label", "x": 0.5, "y": -0.74, "enter": "pop", "at": "00-16-420", "sound": "click"},
+    {"text": "LID", "style": "label", "x": 0.5, "y": -0.6, "enter": "pop", "at": "00-17-240", "sound": "click"},
+    {"text": "SLEEVE", "style": "label", "x": 0.5, "y": -0.46, "enter": "pop", "at": "00-17-780", "sound": "click"},
+    {"count": [0, 0.2], "decimals": 2, "before": "$", "style": "big", "x": 0.5, "y": -0.22, "at": "00-18-740", "dur": 0.6, "sound": "coin"}
+  ]},
+  {"bg": "00-19-900", "camera": {"move": "push-in", "amount": 0.06}, "layers": [
+    {"text": "LEFT  $1.90", "style": "title", "x": -0.55, "y": -0.84, "at": "00-19-920", "until": "00-22-040", "enter": "cut"},
+    {"count": [1.9, 1.5999999999999999], "decimals": 2, "before": "LEFT  $", "style": "title", "x": -0.55, "y": -0.84, "at": "00-22-040", "dur": 0.6, "enter": "cut", "sound": "none"},
+    {"bar": 1.0, "length": 0.237, "thick": 0.07, "color": "accent", "x": -0.8, "y": 0.8, "at": "00-19-920", "dur": 0.2},
+    {"bar": 1.0, "length": 0.157, "thick": 0.07, "color": "teal", "x": -0.32, "y": 0.8, "at": "00-19-920", "dur": 0.2},
+    {"bar": 1.0, "length": 0.061, "thick": 0.07, "color": "white", "x": 0.0, "y": 0.8, "at": "00-19-920", "dur": 0.2},
+    {"bar": 1.0, "length": 0.029, "thick": 0.07, "color": "navy", "x": 0.128, "y": 0.8, "at": "00-19-920", "dur": 0.2},
+    {"bar": 1.0, "length": 0.045, "thick": 0.07, "color": "accent", "x": 0.192, "y": 0.8, "at": "00-22-040", "dur": 0.6},
+    {"text": "COFFEE BEANS", "style": "label", "x": 0.5, "y": -0.6, "enter": "pop", "at": "00-20-300", "sound": "click"},
+    {"count": [0, 0.3], "decimals": 2, "before": "$", "style": "big", "x": 0.5, "y": -0.22, "at": "00-22-040", "dur": 0.6, "sound": "coin"},
+    {"text": "The coffee itself?", "style": "caption", "x": 0, "y": 0.58, "at": "00-20-020", "until": "00-21-500"},
+    {"text": "Only about 30 cents", "style": "caption", "x": 0, "y": 0.58, "at": "00-21-580", "mark": {"words": "30 cents", "at": "00-22-040"}}
+  ]},
+  {"bg": "00-23-700", "camera": {"move": "pan-right", "amount": 0.08}, "layers": [
+    {"text": "LEFT  $1.60", "style": "title", "x": -0.55, "y": -0.84, "at": "00-23-720", "until": "00-24-060", "enter": "cut"},
+    {"count": [1.6, 0.5], "decimals": 2, "before": "LEFT  $", "style": "title", "x": -0.55, "y": -0.84, "at": "00-24-060", "dur": 0.6, "enter": "cut", "sound": "none"},
+    {"bar": 1.0, "length": 0.237, "thick": 0.07, "color": "accent", "x": -0.8, "y": 0.8, "at": "00-23-720", "dur": 0.2},
+    {"bar": 1.0, "length": 0.157, "thick": 0.07, "color": "teal", "x": -0.32, "y": 0.8, "at": "00-23-720", "dur": 0.2},
+    {"bar": 1.0, "length": 0.061, "thick": 0.07, "color": "white", "x": 0.0, "y": 0.8, "at": "00-23-720", "dur": 0.2},
+    {"bar": 1.0, "length": 0.029, "thick": 0.07, "color": "navy", "x": 0.128, "y": 0.8, "at": "00-23-720", "dur": 0.2},
+    {"bar": 1.0, "length": 0.045, "thick": 0.07, "color": "accent", "x": 0.192, "y": 0.8, "at": "00-23-720", "dur": 0.2},
+    {"bar": 1.0, "length": 0.173, "thick": 0.07, "color": "teal", "x": 0.288, "y": 0.8, "at": "00-24-060", "dur": 0.6},
+    {"text": "TAXES", "style": "label", "x": 0.5, "y": -0.74, "enter": "pop", "at": "00-25-180", "sound": "click"},
+    {"text": "CARD FEES", "style": "label", "x": 0.5, "y": -0.6, "enter": "pop", "at": "00-26-100", "sound": "click"},
+    {"text": "EVERYTHING ELSE", "style": "label", "x": 0.5, "y": -0.46, "enter": "pop", "at": "00-26-840", "sound": "click"},
+    {"count": [0, 1.1], "decimals": 2, "before": "$", "style": "big", "x": 0.5, "y": -0.22, "at": "00-24-060", "dur": 0.6, "sound": "coin"},
+    {"text": "What it takes to run a cafe", "style": "caption", "x": 0, "y": 0.58, "at": "00-27-600"}
+  ]},
+  {"bg": "00-29-000", "camera": {"move": "push-in", "amount": 0.06}, "layers": [
+    {"text": "LEFT  $0.50", "style": "title", "x": -0.55, "y": -0.84, "at": "00-29-020", "until": "00-30-340", "enter": "cut"},
+    {"count": [0.5, 0.0], "decimals": 2, "before": "LEFT  $", "style": "title", "x": -0.55, "y": -0.84, "at": "00-30-340", "dur": 0.6, "enter": "cut", "sound": "none"},
+    {"bar": 1.0, "length": 0.237, "thick": 0.07, "color": "accent", "x": -0.8, "y": 0.8, "at": "00-29-020", "dur": 0.2},
+    {"bar": 1.0, "length": 0.157, "thick": 0.07, "color": "teal", "x": -0.32, "y": 0.8, "at": "00-29-020", "dur": 0.2},
+    {"bar": 1.0, "length": 0.061, "thick": 0.07, "color": "white", "x": 0.0, "y": 0.8, "at": "00-29-020", "dur": 0.2},
+    {"bar": 1.0, "length": 0.029, "thick": 0.07, "color": "navy", "x": 0.128, "y": 0.8, "at": "00-29-020", "dur": 0.2},
+    {"bar": 1.0, "length": 0.045, "thick": 0.07, "color": "accent", "x": 0.192, "y": 0.8, "at": "00-29-020", "dur": 0.2},
+    {"bar": 1.0, "length": 0.173, "thick": 0.07, "color": "teal", "x": 0.288, "y": 0.8, "at": "00-29-020", "dur": 0.2},
+    {"bar": 1.0, "length": 0.077, "thick": 0.07, "color": "white", "x": 0.64, "y": 0.8, "at": "00-30-340", "dur": 0.6},
+    {"text": "PROFIT", "style": "label", "x": 0.5, "y": -0.6, "enter": "pop", "at": "00-31-260", "sound": "click"},
+    {"count": [0, 0.5], "decimals": 2, "before": "$", "style": "big", "x": 0.5, "y": -0.22, "at": "00-30-340", "dur": 0.6, "sound": "coin"},
+    {"text": "What the cafe keeps", "style": "caption", "x": 0, "y": 0.58, "at": "00-29-100"}
+  ]},
+  {"bg": "00-32-100", "camera": {"move": "push-in", "amount": 0.06}, "layers": [
+    {"bar": 1.0, "length": 0.237, "thick": 0.07, "color": "accent", "x": -0.8, "y": 0.8, "at": "00-32-120", "dur": 0.2},
+    {"bar": 1.0, "length": 0.157, "thick": 0.07, "color": "teal", "x": -0.32, "y": 0.8, "at": "00-32-120", "dur": 0.2},
+    {"bar": 1.0, "length": 0.061, "thick": 0.07, "color": "white", "x": 0.0, "y": 0.8, "at": "00-32-120", "dur": 0.2},
+    {"bar": 1.0, "length": 0.029, "thick": 0.07, "color": "navy", "x": 0.128, "y": 0.8, "at": "00-32-120", "dur": 0.2},
+    {"bar": 1.0, "length": 0.045, "thick": 0.07, "color": "accent", "x": 0.192, "y": 0.8, "at": "00-32-120", "dur": 0.2},
+    {"bar": 1.0, "length": 0.173, "thick": 0.07, "color": "teal", "x": 0.288, "y": 0.8, "at": "00-32-120", "dur": 0.2},
+    {"bar": 1.0, "length": 0.077, "thick": 0.07, "color": "white", "x": 0.64, "y": 0.8, "at": "00-32-120", "dur": 0.2},
+    {"text": "And the farmer who grew the coffee?", "style": "caption", "x": 0, "y": 0.25, "at": "00-32-400", "until": "00-35-300", "mark": {"words": "farmer", "at": "00-32-400"}},
+    {"text": "OUT OF YOUR $5", "style": "label", "x": 0.5, "y": -0.6, "enter": "pop", "at": "00-34-040", "sound": "click"},
+    {"count": [0, 0.1], "decimals": 2, "before": "$", "style": "big", "x": 0.5, "y": -0.22, "at": "00-35-700", "dur": 0.6, "sound": "coin"},
+    {"bar": 1.0, "length": 0.016, "thick": 0.07, "color": "accent", "x": -0.8, "y": 0.5, "at": "00-35-700", "dur": 0.3},
+    {"text": "THE FARMER", "style": "label", "x": -0.55, "y": 0.5, "enter": "pop", "at": "00-35-900", "sound": "click"},
+    {"circle": [-0.784, 0.5, 0.06, 0.1], "at": "00-36-100", "dur": 0.45, "sound": "marker", "pinned": false}
+  ]},
+  {"bg": "00-36-900", "camera": {"move": "push-in", "amount": 0.06}, "layers": [
+    {"bar": 1.0, "length": 0.237, "thick": 0.07, "color": "accent", "x": -0.8, "y": 0.8, "at": "00-36-920", "dur": 0.2},
+    {"bar": 1.0, "length": 0.157, "thick": 0.07, "color": "teal", "x": -0.32, "y": 0.8, "at": "00-36-920", "dur": 0.2},
+    {"bar": 1.0, "length": 0.061, "thick": 0.07, "color": "white", "x": 0.0, "y": 0.8, "at": "00-36-920", "dur": 0.2},
+    {"bar": 1.0, "length": 0.029, "thick": 0.07, "color": "navy", "x": 0.128, "y": 0.8, "at": "00-36-920", "dur": 0.2},
+    {"bar": 1.0, "length": 0.045, "thick": 0.07, "color": "accent", "x": 0.192, "y": 0.8, "at": "00-36-920", "dur": 0.2},
+    {"bar": 1.0, "length": 0.173, "thick": 0.07, "color": "teal", "x": 0.288, "y": 0.8, "at": "00-36-920", "dur": 0.2},
+    {"bar": 1.0, "length": 0.077, "thick": 0.07, "color": "white", "x": 0.64, "y": 0.8, "at": "00-36-920", "dur": 0.2},
+    {"text": "$5.00", "style": "big", "x": 0.5, "y": -0.3, "enter": "pop", "at": "00-37-000", "sound": "coin"},
+    {"text": "Almost all of it pays for the cafe", "style": "caption", "x": 0, "y": 0.4, "at": "00-38-940", "until": "00-41-800", "mark": {"words": "Almost all", "at": "00-39-980"}},
+    {"text": "not the coffee", "style": "caption", "x": 0, "y": 0.4, "at": "00-41-940", "mark": {"words": "not the coffee", "at": "00-42-080"}},
+    {"text": "BEANS: $0.30", "style": "label", "x": 0.24, "y": 0.66, "enter": "pop", "at": "00-42-080", "sound": "stamp"}
+  ]}
+ ],
+ "transitions": [
+  {"after": "00-00-000", "transition": "color-wipe"},
+  {"after": "00-10-200", "transition": "stripes"},
+  {"after": "00-19-900", "transition": "color-wipe"},
+  {"after": "00-29-000", "transition": "stripes"},
+  {"after": "00-32-100", "transition": "color-wipe"}
+ ]
+}

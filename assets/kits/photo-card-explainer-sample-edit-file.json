@@ -1,0 +1,825 @@
+{
+  "version": 4,
+  "look": {
+    "style": "newsroom"
+  },
+  "sound": {
+    "pops": true,
+    "whooshes": false,
+    "typing": false
+  },
+  "scenes": [
+    {
+      "bg": "00-00-000",
+      "image": "page",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "text": "Every coffee drink",
+          "style": "caption",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": 0,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-00-050",
+          "until": "00-01-100"
+        },
+        {
+          "text": "starts with the same thing",
+          "style": "caption",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": 0,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-01-120"
+        }
+      ]
+    },
+    {
+      "bg": "00-02-580",
+      "image": "page",
+      "camera": {
+        "move": "drift",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "text": "ESPRESSO",
+          "style": "title",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": -0.66,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-02-580",
+          "until": "00-03-480"
+        },
+        {
+          "cutout": "espresso-cup",
+          "x": 0,
+          "y": 0.08,
+          "width": 0.26,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-02-620",
+          "move": {
+            "to": [
+              -0.62,
+              0.08
+            ],
+            "at": "00-03-480",
+            "dur": 0.7
+          }
+        },
+        {
+          "cutout": "espresso-shot",
+          "x": -0.1,
+          "y": 0,
+          "width": 0.2,
+          "enter": "slide-left",
+          "exit": "fade",
+          "at": "00-04-200",
+          "sticker": "shadow"
+        },
+        {
+          "cutout": "grounds",
+          "x": 0.32,
+          "y": 0,
+          "width": 0.2,
+          "enter": "slide-left",
+          "exit": "fade",
+          "at": "00-05-920",
+          "sticker": "shadow"
+        },
+        {
+          "count": [
+            0,
+            30
+          ],
+          "after": " SECONDS",
+          "style": "title",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": 0.8,
+          "at": "00-06-660",
+          "dur": 1.2,
+          "enter": "pop",
+          "exit": "fade",
+          "sound": "counter"
+        }
+      ]
+    },
+    {
+      "bg": "00-07-520",
+      "image": "page",
+      "camera": {
+        "move": "pull-out",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "text": "One small,",
+          "style": "caption",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": 0,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-07-550",
+          "until": "00-08-620"
+        },
+        {
+          "text": "strong shot",
+          "style": "caption",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": 0,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-08-640",
+          "until": "00-10-060"
+        },
+        {
+          "cutout": "crema",
+          "x": 0,
+          "y": -0.05,
+          "width": 0.24,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-10-180",
+          "sticker": "shadow",
+          "idle": "breathe"
+        },
+        {
+          "text": "CREMA",
+          "style": "label",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": 0.68,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-11-540"
+        }
+      ]
+    },
+    {
+      "bg": "00-12-000",
+      "image": "page",
+      "camera": {
+        "move": "drift",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "cutout": "espresso-cup",
+          "x": -0.75,
+          "y": 0,
+          "width": 0.13,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-12-050",
+          "react": {
+            "move": "hop",
+            "at": "00-14-420"
+          }
+        },
+        {
+          "cutout": "americano-cup",
+          "x": -0.45,
+          "y": 0,
+          "width": 0.13,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-12-330",
+          "react": {
+            "move": "hop",
+            "at": "00-14-420"
+          }
+        },
+        {
+          "cutout": "cappuccino-cup",
+          "x": -0.15,
+          "y": 0,
+          "width": 0.13,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-12-610",
+          "react": {
+            "move": "hop",
+            "at": "00-14-420"
+          }
+        },
+        {
+          "cutout": "latte-cup",
+          "x": 0.15,
+          "y": 0,
+          "width": 0.13,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-12-890",
+          "react": {
+            "move": "hop",
+            "at": "00-14-420"
+          }
+        },
+        {
+          "cutout": "mocha-cup",
+          "x": 0.45,
+          "y": 0,
+          "width": 0.13,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-13-170",
+          "react": {
+            "move": "hop",
+            "at": "00-14-420"
+          }
+        },
+        {
+          "cutout": "coldbrew-glass",
+          "x": 0.75,
+          "y": 0,
+          "width": 0.13,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-13-450",
+          "react": {
+            "move": "hop",
+            "at": "00-14-420"
+          }
+        },
+        {
+          "text": "is built on top of it",
+          "style": "caption",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": 0.55,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-14-000"
+        }
+      ]
+    },
+    {
+      "bg": "00-15-300",
+      "image": "page",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "cutout": "water-pour",
+          "x": -0.42,
+          "y": 0.02,
+          "width": 0.22,
+          "enter": "slide-left",
+          "exit": "fade",
+          "at": "00-15-400",
+          "sticker": "shadow"
+        },
+        {
+          "text": "AMERICANO",
+          "style": "title",
+          "box": "none",
+          "color": "navy",
+          "x": 0.4,
+          "y": -0.66,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-17-000"
+        },
+        {
+          "cutout": "americano-cup",
+          "x": 0.4,
+          "y": 0.12,
+          "width": 0.26,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-17-000"
+        }
+      ]
+    },
+    {
+      "bg": "00-17-760",
+      "image": "page",
+      "camera": {
+        "move": "drift",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "cutout": "soldiers-cafe",
+          "x": 0,
+          "y": -0.05,
+          "width": 0.22,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-17-900",
+          "sticker": "shadow",
+          "move": {
+            "to": [
+              -0.24,
+              -0.05
+            ],
+            "at": "00-21-420",
+            "dur": 0.6
+          },
+          "react": {
+            "move": "hop",
+            "at": "00-19-480"
+          }
+        },
+        {
+          "cutout": "diner-coffee",
+          "x": 0.24,
+          "y": -0.05,
+          "width": 0.22,
+          "enter": "slide-left",
+          "exit": "fade",
+          "at": "00-22-400",
+          "sticker": "shadow",
+          "react": {
+            "move": "hop",
+            "at": "00-23-340"
+          }
+        },
+        {
+          "text": "ITALY, THE 1940s",
+          "style": "label",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": 0.68,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-20-200",
+          "until": "00-21-400"
+        }
+      ]
+    },
+    {
+      "bg": "00-23-780",
+      "image": "page",
+      "camera": {
+        "move": "pull-out",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "text": "CAPPUCCINO",
+          "style": "title",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": -0.66,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-23-780",
+          "until": "00-25-300"
+        },
+        {
+          "cutout": "cappuccino-cup",
+          "x": 0,
+          "y": 0.08,
+          "width": 0.26,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-23-820",
+          "move": {
+            "to": [
+              -0.5,
+              0.08
+            ],
+            "at": "00-25-340",
+            "dur": 0.7
+          },
+          "react": {
+            "move": "hop",
+            "at": "00-27-420"
+          }
+        },
+        {
+          "cutout": "milk-steam",
+          "x": 0.45,
+          "y": 0,
+          "width": 0.22,
+          "enter": "slide-left",
+          "exit": "fade",
+          "at": "00-26-060",
+          "sticker": "shadow"
+        }
+      ]
+    },
+    {
+      "bg": "00-28-560",
+      "image": "page",
+      "camera": {
+        "move": "drift",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "cutout": "friar",
+          "x": -0.62,
+          "y": 0.15,
+          "width": 0.2,
+          "enter": "rise",
+          "exit": "fade",
+          "at": "00-29-740",
+          "sticker": "shadow",
+          "move": {
+            "to": [
+              -0.22,
+              0.02
+            ],
+            "at": "00-31-780",
+            "dur": 0.6
+          }
+        },
+        {
+          "cutout": "cappuccino-cup",
+          "x": 0.6,
+          "y": -0.15,
+          "width": 0.24,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-31-000",
+          "move": {
+            "to": [
+              0.25,
+              0.02
+            ],
+            "at": "00-31-780",
+            "dur": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "bg": "00-33-160",
+      "image": "page",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "text": "LATTE",
+          "style": "title",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": -0.66,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-33-160",
+          "until": "00-34-500"
+        },
+        {
+          "cutout": "latte-cup",
+          "x": 0,
+          "y": 0.08,
+          "width": 0.24,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-33-200",
+          "move": {
+            "to": [
+              -0.62,
+              0.08
+            ],
+            "at": "00-34-520",
+            "dur": 0.7
+          }
+        },
+        {
+          "cutout": "latte-layers",
+          "x": -0.1,
+          "y": 0,
+          "width": 0.2,
+          "enter": "rise",
+          "exit": "fade",
+          "at": "00-34-600",
+          "sticker": "shadow",
+          "react": {
+            "move": "hop",
+            "at": "00-36-200"
+          }
+        },
+        {
+          "cutout": "latte-art",
+          "x": 0.32,
+          "y": 0,
+          "width": 0.2,
+          "enter": "slide-left",
+          "exit": "fade",
+          "at": "00-37-400",
+          "sticker": "shadow",
+          "react": {
+            "move": "hop",
+            "at": "00-38-420"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "00-39-640",
+      "image": "page",
+      "camera": {
+        "move": "drift",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "cutout": "chocolate",
+          "x": -0.42,
+          "y": 0.02,
+          "width": 0.22,
+          "enter": "slide-left",
+          "exit": "fade",
+          "at": "00-39-800",
+          "sticker": "shadow"
+        },
+        {
+          "text": "MOCHA",
+          "style": "title",
+          "box": "none",
+          "color": "navy",
+          "x": 0.4,
+          "y": -0.66,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-41-380"
+        },
+        {
+          "cutout": "mocha-cup",
+          "x": 0.4,
+          "y": 0.12,
+          "width": 0.26,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-41-380"
+        }
+      ]
+    },
+    {
+      "bg": "00-42-160",
+      "image": "page",
+      "camera": {
+        "move": "pull-out",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "cutout": "mocha-port",
+          "x": 0,
+          "y": -0.05,
+          "width": 0.22,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-42-300",
+          "sticker": "shadow",
+          "move": {
+            "to": [
+              -0.24,
+              -0.05
+            ],
+            "at": "00-44-460",
+            "dur": 0.6
+          }
+        },
+        {
+          "cutout": "trade-ship",
+          "x": 0.24,
+          "y": -0.05,
+          "width": 0.22,
+          "enter": "slide-left",
+          "exit": "fade",
+          "at": "00-44-600",
+          "sticker": "shadow",
+          "react": {
+            "move": "hop",
+            "at": "00-45-560"
+          }
+        },
+        {
+          "text": "MOCHA, YEMEN",
+          "style": "label",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": 0.68,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-43-240",
+          "until": "00-44-400"
+        }
+      ]
+    },
+    {
+      "bg": "00-46-500",
+      "image": "page",
+      "camera": {
+        "move": "drift",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "text": "COLD BREW",
+          "style": "title",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": -0.66,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-46-680",
+          "until": "00-48-900"
+        },
+        {
+          "cutout": "coldbrew-glass",
+          "x": 0,
+          "y": 0,
+          "width": 0.16,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-46-700",
+          "move": {
+            "to": [
+              -0.6,
+              0
+            ],
+            "at": "00-48-920",
+            "dur": 0.7
+          }
+        },
+        {
+          "text": "NEVER HOT WATER",
+          "style": "label",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": 0.72,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-47-420",
+          "until": "00-48-900"
+        },
+        {
+          "cutout": "cold-steep",
+          "x": 0.05,
+          "y": 0,
+          "width": 0.2,
+          "enter": "slide-left",
+          "exit": "fade",
+          "at": "00-49-040",
+          "sticker": "shadow"
+        },
+        {
+          "count": [
+            0,
+            24
+          ],
+          "after": " HOURS",
+          "style": "title",
+          "box": "none",
+          "color": "navy",
+          "x": 0.62,
+          "y": 0,
+          "at": "00-50-700",
+          "dur": 1,
+          "enter": "pop",
+          "exit": "fade",
+          "sound": "counter"
+        }
+      ]
+    },
+    {
+      "bg": "00-51-580",
+      "image": "page",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "text": "so it tastes smoother",
+          "style": "caption",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": 0,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-51-600",
+          "until": "00-52-680"
+        },
+        {
+          "text": "and less bitter",
+          "style": "caption",
+          "box": "none",
+          "color": "navy",
+          "x": 0,
+          "y": 0,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-52-700"
+        }
+      ]
+    },
+    {
+      "bg": "00-54-240",
+      "image": "page",
+      "camera": {
+        "move": "drift",
+        "amount": 0.07
+      },
+      "layers": [
+        {
+          "cutout": "beans",
+          "x": 0,
+          "y": -0.38,
+          "width": 0.16,
+          "enter": "fade",
+          "exit": "fade",
+          "at": "00-54-260",
+          "sticker": "shadow"
+        },
+        {
+          "cutout": "espresso-cup",
+          "x": -0.75,
+          "y": 0.42,
+          "width": 0.13,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-55-620"
+        },
+        {
+          "cutout": "americano-cup",
+          "x": -0.45,
+          "y": 0.42,
+          "width": 0.13,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-55-740"
+        },
+        {
+          "cutout": "cappuccino-cup",
+          "x": -0.15,
+          "y": 0.42,
+          "width": 0.13,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-55-860"
+        },
+        {
+          "cutout": "latte-cup",
+          "x": 0.15,
+          "y": 0.42,
+          "width": 0.13,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-55-980"
+        },
+        {
+          "cutout": "mocha-cup",
+          "x": 0.45,
+          "y": 0.42,
+          "width": 0.13,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-56-100"
+        },
+        {
+          "cutout": "coldbrew-glass",
+          "x": 0.75,
+          "y": 0.42,
+          "width": 0.13,
+          "enter": "pop",
+          "exit": "fade",
+          "at": "00-56-220"
+        }
+      ],
+      "sfx": [
+        {
+          "sound": "shimmer",
+          "at": "00-56-440"
+        }
+      ]
+    }
+  ]
+}

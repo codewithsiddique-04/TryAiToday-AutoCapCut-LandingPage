@@ -19,6 +19,7 @@
     <button class="menu" type="button" aria-label="Open the menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="links" aria-label="Site">
       <a href="index.html">Home</a>
+      <a href="examples.html">Examples</a>
       <a href="guide.html">Guide</a>
       <a href="edit-file.html" aria-current="page">Edit file</a>
       <a href="sounds.html">Sounds</a>
@@ -180,6 +181,10 @@ rotate   degrees, -8 to 8.
 sticker  true = framed in the style's sticker look. A look name picks one:
          outline, polaroid, tape, corners, shadow.
 depth    front (default), mid (80 % size), back (60 % size).
+parallax share of the camera move it follows (0 to 2, default 1). The
+         shot's picture follows 1, so layers in front of it move more:
+         far hills 1.15, near trees 1.4, front grass 1.8 (layered
+         scenes with a pan). A figure on the ground keeps 1 or it slides.
 flip     true mirrors it.
 enter    cut, fade, pop, slide-left, slide-right, rise. exit: cut, fade.
 idle     none, bob, breathe, sway, shake, jitter
@@ -491,7 +496,7 @@ line. Nothing else, unless the user asked a question.
 <footer class="foot">
   <div class="wrap foot__row">
     <nav aria-label="Footer">
-      <a href="guide.html">Guide</a><a href="edit-file.html">Edit file rules</a><a href="sounds.html">Sounds</a>
+      <a href="examples.html">Examples</a><a href="guide.html">Guide</a><a href="edit-file.html">Edit file rules</a><a href="sounds.html">Sounds</a>
       <a href="index.html#pricing">Pricing</a><a href="refund.html">Refund</a><a href="privacy.html">Privacy</a>
       <a href="index.html#terms">Terms</a><a href="https://discord.gg/5sxVBf3kx8" target="_blank" rel="noopener">Discord</a><a href="mailto:codewithsiddique@gmail.com">Contact</a>
     </nav>

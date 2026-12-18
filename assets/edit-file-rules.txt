@@ -92,6 +92,10 @@ rotate   degrees, -8 to 8.
 sticker  true = framed in the style's sticker look. A look name picks one:
          outline, polaroid, tape, corners, shadow.
 depth    front (default), mid (80 % size), back (60 % size).
+parallax share of the camera move it follows (0 to 2, default 1). The
+         shot's picture follows 1, so layers in front of it move more:
+         far hills 1.15, near trees 1.4, front grass 1.8 (layered
+         scenes with a pan). A figure on the ground keeps 1 or it slides.
 flip     true mirrors it.
 enter    cut, fade, pop, slide-left, slide-right, rise. exit: cut, fade.
 idle     none, bob, breathe, sway, shake, jitter

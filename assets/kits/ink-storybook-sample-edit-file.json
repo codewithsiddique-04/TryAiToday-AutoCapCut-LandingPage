@@ -1,0 +1,87 @@
+{
+ "version": 4,
+ "look": {"style": "archive"},
+ "sound": {"pops": true, "whooshes": false, "typing": false},
+ "transitions": [],
+ "scenes": [
+  {"bg": "00-00-000", "image": "page", "camera": {"move": "push-in", "amount": 0.06}, "layers": [
+    {"cutout": "mclean", "x": 0.0, "y": -0.15, "width": 0.17, "enter": "slide-left", "exit": "fade", "at": "00-01-700", "idle": "breathe", "move": {"to": [-0.62, -0.15], "at": "00-03-790", "dur": 0.7}},
+    {"cutout": "dockworkers", "x": 0.32, "y": -0.17, "width": 0.5, "enter": "slide-left", "exit": "fade", "at": "00-03-790"},
+    {"text": "1956", "style": "big", "x": 0, "y": -0.1, "enter": "pop", "exit": "fade", "at": "00-00-090", "until": "00-01-700", "sound": "boom"},
+    {"text": "a trucking boss named Malcom McLean", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-01-700", "until": "00-03-790"},
+    {"text": "watched dockworkers load a ship by hand.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-03-790"}
+  ]},
+  {"bg": "00-06-400", "image": "page", "camera": {"move": "drift", "amount": 0.05}, "layers": [
+    {"cutout": "sack", "x": -0.6, "y": -0.15, "width": 0.26, "enter": "rise", "exit": "fade", "at": "00-06-510", "react": {"move": "hop", "at": "00-09-380"}},
+    {"cutout": "barrel", "x": 0.0, "y": -0.15, "width": 0.22, "enter": "rise", "exit": "fade", "at": "00-07-470", "react": {"move": "hop", "at": "00-09-620"}},
+    {"cutout": "crate", "x": 0.6, "y": -0.15, "width": 0.28, "enter": "rise", "exit": "fade", "at": "00-08-400", "react": {"move": "hop", "at": "00-09-860"}},
+    {"text": "Sacks.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-06-510", "until": "00-07-470"},
+    {"text": "Barrels.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-07-470", "until": "00-08-400"},
+    {"text": "Crates.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-08-400", "until": "00-09-380"},
+    {"text": "One piece at a time.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-09-380"}
+  ]},
+  {"bg": "00-10-600", "image": "page", "camera": {"move": "push-in", "amount": 0.1}, "layers": [
+    {"cutout": "ship-port", "x": -0.45, "y": -0.12, "width": 0.42, "enter": "fade", "exit": "fade", "at": "00-10-640", "idle": "bob"},
+    {"text": "A ship could sit in port for days.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-10-640"}
+  ]},
+  {"bg": "00-12-800", "image": "page", "camera": {"move": "pan-right", "amount": 0.05}, "layers": [
+    {"cutout": "mclean-thinking", "x": 0.0, "y": -0.15, "width": 0.17, "enter": "slide-left", "exit": "fade", "at": "00-13-040", "idle": "breathe", "move": {"to": [-0.55, -0.15], "at": "00-15-350", "dur": 0.6}, "react": {"move": "hop", "at": "00-15-400"}},
+    {"cutout": "crane-lift", "x": 0.47, "y": -0.15, "width": 0.28, "enter": "rise", "exit": "fade", "at": "00-16-200", "idle": "sway"},
+    {"line": [[-0.414, -0.131], [-0.003, -0.131]], "arrow": true, "color": "ink", "pinned": true, "at": "00-15-900", "dur": 0.5},
+    {"text": "So McLean asked a simple question:", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-12-860", "until": "00-15-350"},
+    {"text": "why not lift the whole truck box onto the ship?", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-15-350"}
+  ]},
+  {"bg": "00-18-200", "image": "page", "camera": {"move": "drift", "amount": 0.05}, "layers": [
+    {"cutout": "ideal-x", "x": -0.5, "y": -0.2, "width": 0.55, "enter": "slide-right", "exit": "fade", "at": "00-19-360", "idle": "bob", "move": {"to": [-0.3, -0.2], "at": "00-21-530", "dur": 2.0}},
+    {"cutout": "boxes-stack", "x": 0.62, "y": -0.2, "width": 0.26, "enter": "rise", "exit": "fade", "at": "00-24-110", "sound": "thud"},
+    {"text": "That April, an old tanker", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-18-230", "until": "00-20-170"},
+    {"text": "called the Ideal X", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-20-170", "until": "00-21-530"},
+    {"text": "sailed from Newark to Houston,", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-21-530", "until": "00-23-650"},
+    {"text": "carrying fifty-eight steel boxes.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-23-650"}
+  ]},
+  {"bg": "00-26-100", "image": "page", "camera": {"move": "push-in", "amount": 0.06}, "sfx": [{"sound": "ding", "at": "00-32-350"}], "layers": [
+    {"cutout": "hand-cost", "x": -0.5, "y": -0.15, "width": 0.34, "enter": "slide-left", "exit": "fade", "at": "00-26-170", "idle": "shake"},
+    {"cutout": "crane-cheap", "x": 0.52, "y": -0.15, "width": 0.3, "enter": "rise", "exit": "fade", "at": "00-30-980", "idle": "sway", "sound": "coin"},
+    {"line": [[-0.221, -0.131], [0.024, -0.131]], "arrow": true, "color": "ink", "pinned": true, "at": "00-30-850", "dur": 0.5},
+    {"text": "Loading by hand cost about five dollars", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-26-170", "until": "00-28-690"},
+    {"text": "and eighty-three cents a ton.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-28-690", "until": "00-30-850"},
+    {"text": "With boxes, McLean put it at sixteen cents.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-30-850"}
+  ]},
+  {"bg": "00-33-800", "image": "page", "camera": {"move": "pull-out", "amount": 0.06}, "layers": [
+    {"cutout": "box", "x": 0.0, "y": -0.1, "width": 0.36, "enter": "pop", "exit": "fade", "at": "00-34-020", "move": {"to": [-0.55, -0.1], "at": "00-35-620", "dur": 0.6}},
+    {"cutout": "ship-small", "x": 0.2, "y": -0.45, "width": 0.24, "enter": "slide-left", "exit": "fade", "at": "00-37-150", "idle": "bob"},
+    {"cutout": "crane-small", "x": 0.68, "y": -0.45, "width": 0.2, "enter": "rise", "exit": "fade", "at": "00-37-820", "idle": "sway"},
+    {"cutout": "train", "x": 0.2, "y": 0.25, "width": 0.24, "enter": "slide-left", "exit": "fade", "at": "00-38-650"},
+    {"cutout": "truck", "x": 0.7, "y": 0.25, "width": 0.21, "enter": "slide-left", "exit": "fade", "at": "00-39-190"},
+    {"text": "Then the boxes were standardized,", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-33-850", "until": "00-35-620"},
+    {"text": "so one box fits every ship,", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-35-620", "until": "00-37-820"},
+    {"text": "crane, train and truck on Earth.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-37-820"}
+  ]},
+  {"bg": "00-40-500", "image": "page", "camera": {"move": "push-in", "amount": 0.06}, "layers": [
+    {"cutout": "port-big", "x": -0.48, "y": -0.15, "width": 0.45, "enter": "rise", "exit": "fade", "at": "00-40-530", "until": "00-42-890"},
+    {"cutout": "giant-ship", "x": 0.48, "y": -0.15, "width": 0.45, "enter": "slide-left", "exit": "fade", "at": "00-41-650", "until": "00-42-890", "idle": "bob"},
+    {"cutout": "giant-ship", "x": 0.0, "y": -0.3, "width": 0.75, "enter": "pop", "exit": "fade", "at": "00-42-950", "idle": "bob"},
+    {"count": [0, 20000], "decimals": 0, "after": " boxes", "style": "big", "color": "ink", "pinned": true, "x": -0.125, "y": 0.411, "at": "00-44-600", "dur": 1.4, "sound": "counter"},
+    {"text": "Ports got bigger.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-40-530", "until": "00-41-650"},
+    {"text": "Ships got bigger.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-41-650", "until": "00-42-890"},
+    {"text": "Today the largest have room", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-42-890", "until": "00-44-580"},
+    {"text": "for more than twenty thousand boxes.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-44-580"}
+  ]},
+  {"bg": "00-47-100", "image": "page", "camera": {"move": "drift", "amount": 0.04}, "layers": [
+    {"cutout": "factory", "x": -0.6, "y": -0.4, "width": 0.3, "enter": "slide-left", "exit": "fade", "at": "00-48-750"},
+    {"cutout": "ship-sailing", "x": 0.0, "y": 0.15, "width": 0.32, "enter": "slide-left", "exit": "fade", "at": "00-50-840", "idle": "bob"},
+    {"cutout": "you-parcel", "x": 0.6, "y": -0.4, "width": 0.28, "enter": "rise", "exit": "fade", "at": "00-51-650", "react": {"move": "hop", "at": "00-52-980"}},
+    {"line": [[-0.65, 0.007], [-0.65, 0.131], [-0.449, 0.131]], "arrow": true, "color": "ink", "pinned": true, "at": "00-50-670", "dur": 0.6},
+    {"line": [[0.199, 0.131], [0.4, 0.131], [0.4, 0.009]], "arrow": true, "color": "ink", "pinned": true, "at": "00-51-450", "dur": 0.6},
+    {"text": "Shipping got so cheap", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-47-180", "until": "00-48-580"},
+    {"text": "that making things far away,", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-48-580", "until": "00-50-670"},
+    {"text": "and sailing them to you,", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-50-670", "until": "00-52-400"},
+    {"text": "finally made sense.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-52-400"}
+  ]},
+  {"bg": "00-53-900", "image": "page", "camera": {"move": "push-in", "amount": 0.1}, "sfx": [{"sound": "shimmer", "at": "00-56-820"}], "layers": [
+    {"cutout": "world-boxes", "x": 0.0, "y": -0.2, "width": 0.36, "enter": "pop", "exit": "fade", "at": "00-54-030", "idle": "sway"},
+    {"text": "The box didn't just move the world's goods.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-54-030", "until": "00-56-820"},
+    {"text": "It rewired where they're made.", "style": "caption", "box": "none", "color": "ink", "x": 0, "y": 0.78, "enter": "fade", "at": "00-56-820"}
+  ]}
+ ]
+}

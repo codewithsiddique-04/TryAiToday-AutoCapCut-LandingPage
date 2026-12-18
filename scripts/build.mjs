@@ -187,7 +187,7 @@ const blocks = {
 
 // ---------- Shared header and footer ----------
 const NAV = [
-  ["index.html", "Home"], ["guide.html", "Guide"], ["edit-file.html", "Edit file"],
+  ["index.html", "Home"], ["examples.html", "Examples"], ["guide.html", "Guide"], ["edit-file.html", "Edit file"],
   ["sounds.html", "Sounds"], ["transitions.html", "Transitions"], ["overlays.html", "Overlays"], ["styles.html", "Styles"],
 ];
 const DISCORD = "https://discord.gg/5sxVBf3kx8";
@@ -206,7 +206,7 @@ const header = (page) => `<header class="top">
 const footer = `<footer class="foot">
   <div class="wrap foot__row">
     <nav aria-label="Footer">
-      <a href="guide.html">Guide</a><a href="edit-file.html">Edit file rules</a><a href="sounds.html">Sounds</a>
+      <a href="examples.html">Examples</a><a href="guide.html">Guide</a><a href="edit-file.html">Edit file rules</a><a href="sounds.html">Sounds</a>
       <a href="index.html#pricing">Pricing</a><a href="refund.html">Refund</a><a href="privacy.html">Privacy</a>
       <a href="index.html#terms">Terms</a><a href="${DISCORD}" target="_blank" rel="noopener">Discord</a><a href="mailto:codewithsiddique@gmail.com">Contact</a>
     </nav>

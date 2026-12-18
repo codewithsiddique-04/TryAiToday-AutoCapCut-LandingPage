@@ -1,0 +1,798 @@
+{
+ "version": 4,
+ "look": {
+  "style": "newsroom"
+ },
+ "sound": {
+  "pops": true,
+  "whooshes": true
+ },
+ "scenes": [
+  {
+   "bg": "00-00-000",
+   "image": "stage",
+   "camera": {
+    "move": "push-in",
+    "amount": 0.06
+   },
+   "layers": [
+    {
+     "text": "GUESS THE COUNTRY",
+     "style": "title",
+     "x": 0,
+     "y": -0.42,
+     "at": "00-00-200",
+     "enter": "pop"
+    },
+    {
+     "text": "from its shape",
+     "style": "caption",
+     "x": 0,
+     "y": -0.24,
+     "at": "00-01-380"
+    },
+    {
+     "text": "4 ROUNDS",
+     "style": "label",
+     "x": 0,
+     "y": 0.0,
+     "at": "00-02-140",
+     "sound": "click"
+    },
+    {
+     "text": "GO!",
+     "style": "big",
+     "x": 0,
+     "y": 0.25,
+     "at": "00-03-500",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "bg": "00-04-520",
+   "image": "stage",
+   "camera": {
+    "move": "drift",
+    "amount": 0.04
+   },
+   "layers": [
+    {
+     "text": "ROUND 1",
+     "style": "label",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-04-520",
+     "sound": "swoosh",
+     "until": "00-11-180"
+    },
+    {
+     "cutout": "shape-italy",
+     "x": 0,
+     "y": -0.26,
+     "width": 0.55,
+     "enter": "pop",
+     "at": "00-05-400",
+     "sound": "pop",
+     "idle": "bob"
+    },
+    {
+     "text": "A long boot kicking a ball",
+     "style": "caption",
+     "x": 0,
+     "y": 0.24,
+     "at": "00-05-660",
+     "mark": {
+      "words": "kicking a ball",
+      "at": "00-06-900"
+     }
+    },
+    {
+     "text": "A  Spain",
+     "style": "caption",
+     "x": 0,
+     "y": 0.4,
+     "at": "00-08-460",
+     "enter": "pop",
+     "sound": "click",
+     "until": "00-12-850",
+     "exit": "fade"
+    },
+    {
+     "text": "B  Italy",
+     "style": "caption",
+     "x": 0,
+     "y": 0.53,
+     "at": "00-09-360",
+     "enter": "pop",
+     "sound": "click",
+     "mark": {
+      "words": "Italy",
+      "at": "00-12-850"
+     }
+    },
+    {
+     "text": "C  Greece",
+     "style": "caption",
+     "x": 0,
+     "y": 0.66,
+     "at": "00-10-060",
+     "enter": "pop",
+     "sound": "click",
+     "until": "00-12-850",
+     "exit": "fade"
+    },
+    {
+     "text": "3",
+     "style": "big",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-11-180",
+     "enter": "pop",
+     "sound": "tick",
+     "until": "00-11-640",
+     "color": "accent"
+    },
+    {
+     "text": "2",
+     "style": "big",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-11-640",
+     "enter": "pop",
+     "sound": "tick",
+     "until": "00-12-240",
+     "color": "accent"
+    },
+    {
+     "text": "1",
+     "style": "big",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-12-240",
+     "enter": "pop",
+     "sound": "tick",
+     "until": "00-12-850",
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "ding",
+     "at": "00-12-850"
+    }
+   ]
+  },
+  {
+   "bg": "00-13-440",
+   "image": "italy-photo",
+   "camera": {
+    "move": "push-in",
+    "amount": 0.12
+   },
+   "layers": [
+    {
+     "text": "ITALY!",
+     "style": "title",
+     "x": 0,
+     "y": -0.62,
+     "at": "00-13-560",
+     "enter": "pop",
+     "sound": "boom"
+    },
+    {
+     "text": "The boot even has a heel",
+     "style": "caption",
+     "x": 0,
+     "y": 0.36,
+     "at": "00-14-420",
+     "mark": {
+      "words": "heel",
+      "at": "00-15-520"
+     }
+    },
+    {
+     "cutout": "shape-italy",
+     "sticker": true,
+     "x": 0.55,
+     "y": -0.3,
+     "width": 0.231,
+     "rotate": 3,
+     "enter": "pop",
+     "at": "00-15-320",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "bg": "00-16-420",
+   "image": "stage",
+   "camera": {
+    "move": "drift",
+    "amount": 0.04
+   },
+   "layers": [
+    {
+     "text": "ROUND 2",
+     "style": "label",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-16-420",
+     "sound": "swoosh",
+     "until": "00-23-180"
+    },
+    {
+     "cutout": "shape-australia",
+     "x": 0,
+     "y": -0.26,
+     "width": 0.68,
+     "enter": "pop",
+     "at": "00-17-260",
+     "sound": "pop",
+     "idle": "bob"
+    },
+    {
+     "text": "One huge island, as big as a continent",
+     "style": "caption",
+     "x": 0,
+     "y": 0.24,
+     "at": "00-17-500",
+     "mark": {
+      "words": "as big as a continent",
+      "at": "00-18-720"
+     }
+    },
+    {
+     "text": "A  Brazil",
+     "style": "caption",
+     "x": 0,
+     "y": 0.4,
+     "at": "00-20-280",
+     "enter": "pop",
+     "sound": "click",
+     "until": "00-25-100",
+     "exit": "fade"
+    },
+    {
+     "text": "B  Canada",
+     "style": "caption",
+     "x": 0,
+     "y": 0.53,
+     "at": "00-21-460",
+     "enter": "pop",
+     "sound": "click",
+     "until": "00-25-100",
+     "exit": "fade"
+    },
+    {
+     "text": "C  Australia",
+     "style": "caption",
+     "x": 0,
+     "y": 0.66,
+     "at": "00-22-060",
+     "enter": "pop",
+     "sound": "click",
+     "mark": {
+      "words": "Australia",
+      "at": "00-25-100"
+     }
+    },
+    {
+     "text": "3",
+     "style": "big",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-23-180",
+     "enter": "pop",
+     "sound": "tick",
+     "until": "00-23-760",
+     "color": "accent"
+    },
+    {
+     "text": "2",
+     "style": "big",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-23-760",
+     "enter": "pop",
+     "sound": "tick",
+     "until": "00-24-460",
+     "color": "accent"
+    },
+    {
+     "text": "1",
+     "style": "big",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-24-460",
+     "enter": "pop",
+     "sound": "tick",
+     "until": "00-25-100",
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "ding",
+     "at": "00-25-100"
+    }
+   ]
+  },
+  {
+   "bg": "00-25-720",
+   "image": "australia-photo",
+   "camera": {
+    "move": "push-in",
+    "amount": 0.12
+   },
+   "layers": [
+    {
+     "text": "AUSTRALIA!",
+     "style": "title",
+     "x": 0,
+     "y": -0.62,
+     "at": "00-25-840",
+     "enter": "pop",
+     "sound": "boom"
+    },
+    {
+     "text": "One country, one whole continent",
+     "style": "caption",
+     "x": 0,
+     "y": 0.36,
+     "at": "00-26-760",
+     "mark": {
+      "words": "whole continent",
+      "at": "00-28-400"
+     }
+    },
+    {
+     "cutout": "shape-australia",
+     "sticker": true,
+     "x": 0.55,
+     "y": -0.3,
+     "width": 0.2856,
+     "rotate": 3,
+     "enter": "pop",
+     "at": "00-27-660",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "bg": "00-29-740",
+   "image": "stage",
+   "camera": {
+    "move": "drift",
+    "amount": 0.04
+   },
+   "layers": [
+    {
+     "text": "ROUND 3",
+     "style": "label",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-29-740",
+     "sound": "swoosh",
+     "until": "00-36-340"
+    },
+    {
+     "cutout": "shape-india",
+     "x": 0,
+     "y": -0.26,
+     "width": 0.56,
+     "enter": "pop",
+     "at": "00-30-640",
+     "sound": "pop",
+     "idle": "bob"
+    },
+    {
+     "text": "A giant triangle pointing down",
+     "style": "caption",
+     "x": 0,
+     "y": 0.24,
+     "at": "00-31-000",
+     "mark": {
+      "words": "pointing down",
+      "at": "00-31-900"
+     }
+    },
+    {
+     "text": "A  Mexico",
+     "style": "caption",
+     "x": 0,
+     "y": 0.4,
+     "at": "00-33-700",
+     "enter": "pop",
+     "sound": "click",
+     "until": "00-38-450",
+     "exit": "fade"
+    },
+    {
+     "text": "B  India",
+     "style": "caption",
+     "x": 0,
+     "y": 0.53,
+     "at": "00-34-640",
+     "enter": "pop",
+     "sound": "click",
+     "mark": {
+      "words": "India",
+      "at": "00-38-450"
+     }
+    },
+    {
+     "text": "C  Egypt",
+     "style": "caption",
+     "x": 0,
+     "y": 0.66,
+     "at": "00-35-420",
+     "enter": "pop",
+     "sound": "click",
+     "until": "00-38-450",
+     "exit": "fade"
+    },
+    {
+     "text": "3",
+     "style": "big",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-36-340",
+     "enter": "pop",
+     "sound": "tick",
+     "until": "00-37-040",
+     "color": "accent"
+    },
+    {
+     "text": "2",
+     "style": "big",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-37-040",
+     "enter": "pop",
+     "sound": "tick",
+     "until": "00-37-800",
+     "color": "accent"
+    },
+    {
+     "text": "1",
+     "style": "big",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-37-800",
+     "enter": "pop",
+     "sound": "tick",
+     "until": "00-38-450",
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "ding",
+     "at": "00-38-450"
+    }
+   ]
+  },
+  {
+   "bg": "00-39-080",
+   "image": "india-photo",
+   "camera": {
+    "move": "push-in",
+    "amount": 0.12
+   },
+   "layers": [
+    {
+     "text": "INDIA!",
+     "style": "title",
+     "x": 0,
+     "y": -0.62,
+     "at": "00-39-200",
+     "enter": "pop",
+     "sound": "boom"
+    },
+    {
+     "text": "The Himalayas along the top",
+     "style": "caption",
+     "x": 0,
+     "y": 0.36,
+     "at": "00-40-000",
+     "mark": {
+      "words": "Himalayas",
+      "at": "00-40-500"
+     }
+    },
+    {
+     "cutout": "shape-india",
+     "sticker": true,
+     "x": 0.55,
+     "y": -0.3,
+     "width": 0.23520000000000002,
+     "rotate": 3,
+     "enter": "pop",
+     "at": "00-40-900",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "bg": "00-41-920",
+   "image": "stage",
+   "camera": {
+    "move": "drift",
+    "amount": 0.04
+   },
+   "layers": [
+    {
+     "text": "ROUND 4",
+     "style": "label",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-41-920",
+     "sound": "swoosh",
+     "until": "00-50-500"
+    },
+    {
+     "text": "THE HARDEST",
+     "style": "label",
+     "x": 0,
+     "y": -0.74,
+     "at": "00-42-920",
+     "until": "00-50-500",
+     "sound": "click"
+    },
+    {
+     "cutout": "shape-chile",
+     "x": -0.3,
+     "y": -0.22,
+     "width": 0.14,
+     "enter": "pop",
+     "at": "00-43-880",
+     "sound": "pop"
+    },
+    {
+     "count": [
+      0,
+      4000
+     ],
+     "after": " km",
+     "style": "caption",
+     "x": 0.35,
+     "y": -0.3,
+     "at": "00-45-300",
+     "dur": 1.1,
+     "sound": "counter"
+    },
+    {
+     "text": "A thin ribbon",
+     "style": "caption",
+     "x": 0,
+     "y": 0.24,
+     "at": "00-44-060"
+    },
+    {
+     "text": "top to bottom",
+     "style": "label",
+     "x": 0.35,
+     "y": -0.12,
+     "at": "00-46-440",
+     "sound": "click"
+    },
+    {
+     "text": "A  Peru",
+     "style": "caption",
+     "x": 0,
+     "y": 0.4,
+     "at": "00-47-860",
+     "enter": "pop",
+     "sound": "click",
+     "until": "00-52-350",
+     "exit": "fade"
+    },
+    {
+     "text": "B  Norway",
+     "style": "caption",
+     "x": 0,
+     "y": 0.53,
+     "at": "00-48-920",
+     "enter": "pop",
+     "sound": "click",
+     "until": "00-52-350",
+     "exit": "fade"
+    },
+    {
+     "text": "C  Chile",
+     "style": "caption",
+     "x": 0,
+     "y": 0.66,
+     "at": "00-49-620",
+     "enter": "pop",
+     "sound": "click",
+     "mark": {
+      "words": "Chile",
+      "at": "00-52-350"
+     }
+    },
+    {
+     "text": "3",
+     "style": "big",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-50-500",
+     "enter": "pop",
+     "sound": "tick",
+     "until": "00-51-020",
+     "color": "accent"
+    },
+    {
+     "text": "2",
+     "style": "big",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-51-020",
+     "enter": "pop",
+     "sound": "tick",
+     "until": "00-51-640",
+     "color": "accent"
+    },
+    {
+     "text": "1",
+     "style": "big",
+     "x": 0,
+     "y": -0.86,
+     "at": "00-51-640",
+     "enter": "pop",
+     "sound": "tick",
+     "until": "00-52-350",
+     "color": "accent"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "ding",
+     "at": "00-52-350"
+    }
+   ]
+  },
+  {
+   "bg": "00-53-100",
+   "image": "chile-photo",
+   "camera": {
+    "move": "push-in",
+    "amount": 0.12
+   },
+   "layers": [
+    {
+     "text": "CHILE!",
+     "style": "title",
+     "x": 0,
+     "y": -0.62,
+     "at": "00-53-220",
+     "enter": "pop",
+     "sound": "boom"
+    },
+    {
+     "text": "Drive across it in a few hours",
+     "style": "caption",
+     "x": 0,
+     "y": 0.36,
+     "at": "00-54-080",
+     "mark": {
+      "words": "a few hours",
+      "at": "00-56-000"
+     }
+    },
+    {
+     "cutout": "shape-chile",
+     "sticker": true,
+     "x": 0.62,
+     "y": -0.3,
+     "width": 0.07,
+     "rotate": 3,
+     "enter": "pop",
+     "at": "00-54-980",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "bg": "00-57-140",
+   "image": "stage",
+   "camera": {
+    "move": "push-in",
+    "amount": 0.06
+   },
+   "layers": [
+    {
+     "text": "HOW MANY DID YOU GET?",
+     "style": "title",
+     "x": 0,
+     "y": -0.5,
+     "at": "00-57-140",
+     "enter": "pop",
+     "sound": "ding"
+    },
+    {
+     "cutout": "shape-italy",
+     "x": -0.62,
+     "y": -0.1,
+     "width": 0.2,
+     "enter": "pop",
+     "at": "00-57-400",
+     "sound": "pop"
+    },
+    {
+     "cutout": "shape-australia",
+     "x": -0.2,
+     "y": -0.1,
+     "width": 0.26,
+     "enter": "pop",
+     "at": "00-57-650",
+     "sound": "pop"
+    },
+    {
+     "cutout": "shape-india",
+     "x": 0.22,
+     "y": -0.1,
+     "width": 0.2,
+     "enter": "pop",
+     "at": "00-57-900",
+     "sound": "pop"
+    },
+    {
+     "cutout": "shape-chile",
+     "x": 0.58,
+     "y": -0.1,
+     "width": 0.05,
+     "enter": "pop",
+     "at": "00-58-150",
+     "sound": "pop"
+    },
+    {
+     "text": "Tell us in the comments",
+     "style": "caption",
+     "x": 0,
+     "y": 0.3,
+     "at": "00-58-760"
+    }
+   ]
+  }
+ ],
+ "transitions": [
+  {
+   "after": "00-00-000",
+   "transition": "color-wipe"
+  },
+  {
+   "after": "00-13-440",
+   "transition": "stripes"
+  },
+  {
+   "after": "00-16-420",
+   "transition": "color-wipe"
+  },
+  {
+   "after": "00-25-720",
+   "transition": "stripes"
+  },
+  {
+   "after": "00-29-740",
+   "transition": "color-wipe"
+  },
+  {
+   "after": "00-39-080",
+   "transition": "stripes"
+  },
+  {
+   "after": "00-41-920",
+   "transition": "color-wipe"
+  },
+  {
+   "after": "00-53-100",
+   "transition": "stripes"
+  },
+  {
+   "after": "00-53-100",
+   "transition": "color-wipe"
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "version": 4,
+ "look": {
+  "style": "paper",
+  "grain": true
+ },
+ "sound": {
+  "pops": true,
+  "whooshes": true
+ },
+ "scenes": [
+  {
+   "bg": "00-00-000",
+   "camera": {
+    "move": "push-in",
+    "amount": 0.08
+   },
+   "layers": [
+    {
+     "text": "1948",
+     "style": "label",
+     "x": -0.66,
+     "y": -0.72,
+     "enter": "pop",
+     "at": "00-00-360",
+     "sound": "stamp"
+    },
+    {
+     "text": "PHILADELPHIA",
+     "style": "label",
+     "x": -0.6,
+     "y": -0.6,
+     "enter": "pop",
+     "at": "00-03-000"
+    },
+    {
+     "text": "A supermarket boss had a problem",
+     "style": "caption",
+     "x": 0,
+     "y": 0.78,
+     "enter": "type",
+     "at": "00-01-780",
+     "mark": {
+      "words": "problem",
+      "at": "00-04-040"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "00-05-060",
+   "image": "board",
+   "camera": {
+    "move": "drift",
+    "amount": 0.04
+   },
+   "layers": [
+    {
+     "cutout": "shopper",
+     "sticker": true,
+     "x": -0.5,
+     "y": -0.03,
+     "width": 0.12,
+     "enter": "slide-right",
+     "at": "00-05-100",
+     "idle": "shake"
+    },
+    {
+     "text": "SLOW",
+     "style": "label",
+     "x": -0.15,
+     "y": -0.55,
+     "enter": "pop",
+     "at": "00-05-780",
+     "box": "stamp",
+     "sound": "stamp"
+    },
+    {
+     "cutout": "cash-register",
+     "sticker": true,
+     "x": 0.42,
+     "y": 0.02,
+     "width": 0.3,
+     "enter": "pop",
+     "at": "00-06-860",
+     "sound": "thud"
+    },
+    {
+     "text": "Every price typed in by hand",
+     "style": "caption",
+     "x": 0,
+     "y": 0.78,
+     "enter": "type",
+     "at": "00-06-620",
+     "mark": {
+      "words": "by hand",
+      "at": "00-07-840"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "00-09-020",
+   "image": "map-east",
+   "camera": {
+    "move": "push-in",
+    "amount": 0.06
+   },
+   "layers": [
+    {
+     "pin": "PHILADELPHIA",
+     "x": -0.03,
+     "y": -0.58,
+     "side": "left",
+     "at": "00-09-300"
+    },
+    {
+     "line": [
+      [
+       -0.03,
+       -0.58
+      ],
+      [
+       -0.05,
+       -0.3
+      ],
+      [
+       -0.18,
+       0.1
+      ],
+      [
+       -0.22,
+       0.45
+      ],
+      [
+       -0.19,
+       0.79
+      ]
+     ],
+     "at": "00-10-780",
+     "dur": 1.2,
+     "arrow": true
+    },
+    {
+     "cutout": "woodland-stand",
+     "sticker": true,
+     "x": 0.3,
+     "y": -0.45,
+     "width": 0.08,
+     "enter": "pop",
+     "at": "00-09-980",
+     "move": {
+      "to": [
+       0.12,
+       0.5
+      ],
+      "at": "00-10-780",
+      "dur": 1.2
+     }
+    },
+    {
+     "pin": "MIAMI BEACH",
+     "x": -0.19,
+     "y": 0.79,
+     "side": "left",
+     "at": "00-11-660"
+    },
+    {
+     "text": "JOSEPH WOODLAND",
+     "style": "label",
+     "x": -0.55,
+     "y": 0.2,
+     "enter": "pop",
+     "at": "00-09-980"
+    }
+   ]
+  },
+  {
+   "bg": "00-11-980",
+   "image": "beach",
+   "camera": {
+    "move": "push-in",
+    "amount": 0.08
+   },
+   "layers": [
+    {
+     "cutout": "woodland-sit",
+     "sticker": true,
+     "x": -0.45,
+     "y": 0.22,
+     "width": 0.24,
+     "enter": "fade",
+     "at": "00-12-050",
+     "idle": "breathe"
+    },
+    {
+     "text": "\u2022",
+     "style": "big",
+     "x": 0.05,
+     "y": 0.3,
+     "enter": "pop",
+     "at": "00-14-640",
+     "color": "ink"
+    },
+    {
+     "text": "\u2014",
+     "style": "big",
+     "x": 0.25,
+     "y": 0.3,
+     "enter": "pop",
+     "at": "00-15-200",
+     "color": "ink"
+    },
+    {
+     "text": "\u2022",
+     "style": "big",
+     "x": 0.45,
+     "y": 0.3,
+     "enter": "pop",
+     "at": "00-15-580",
+     "color": "ink"
+    },
+    {
+     "text": "\u2014",
+     "style": "big",
+     "x": 0.65,
+     "y": 0.3,
+     "enter": "pop",
+     "at": "00-16-080",
+     "color": "ink"
+    },
+    {
+     "text": "Sitting on the sand",
+     "style": "caption",
+     "x": 0,
+     "y": 0.78,
+     "enter": "type",
+     "at": "00-13-060",
+     "mark": {
+      "words": "sand",
+      "at": "00-13-600"
+     },
+     "until": "00-14-400"
+    },
+    {
+     "text": "the dots and dashes of Morse code",
+     "style": "caption",
+     "x": 0,
+     "y": 0.78,
+     "enter": "type",
+     "at": "00-14-460",
+     "mark": {
+      "words": "Morse code",
+      "at": "00-15-880"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "00-17-800",
+   "image": "board",
+   "camera": {
+    "move": "still"
+   },
+   "layers": [
+    {
+     "text": "\u2022",
+     "style": "big",
+     "x": -0.4,
+     "y": -0.55,
+     "enter": "pop",
+     "at": "00-17-850",
+     "color": "ink",
+     "until": "00-20-000"
+    },
+    {
+     "text": "\u2014",
+     "style": "big",
+     "x": 0.0,
+     "y": -0.55,
+     "enter": "pop",
+     "at": "00-17-950",
+     "color": "ink",
+     "until": "00-20-000"
+    },
+    {
+     "text": "\u2022",
+     "style": "big",
+     "x": 0.4,
+     "y": -0.55,
+     "enter": "pop",
+     "at": "00-18-050",
+     "color": "ink",
+     "until": "00-20-000"
+    },
+    {
+     "line": [
+      [
+       -0.4,
+       -0.42
+      ],
+      [
+       -0.4,
+       0.35
+      ]
+     ],
+     "at": "00-18-100",
+     "dur": 0.6,
+     "dashed": false,
+     "pinned": false,
+     "until": "00-20-000"
+    },
+    {
+     "line": [
+      [
+       0.0,
+       -0.42
+      ],
+      [
+       0.0,
+       0.35
+      ]
+     ],
+     "at": "00-18-300",
+     "dur": 0.6,
+     "dashed": false,
+     "pinned": false,
+     "until": "00-20-000"
+    },
+    {
+     "line": [
+      [
+       0.4,
+       -0.42
+      ],
+      [
+       0.4,
+       0.35
+      ]
+     ],
+     "at": "00-18-500",
+     "dur": 0.6,
+     "dashed": false,
+     "pinned": false,
+     "until": "00-20-000"
+    },
+    {
+     "cutout": "barcode-label",
+     "sticker": true,
+     "x": 0,
+     "y": -0.1,
+     "width": 0.4,
+     "enter": "pop",
+     "at": "00-20-120",
+     "sound": "ding"
+    },
+    {
+     "text": "THIN",
+     "style": "label",
+     "x": -0.3,
+     "y": 0.45,
+     "enter": "pop",
+     "at": "00-20-140",
+     "box": "marker"
+    },
+    {
+     "text": "THICK",
+     "style": "label",
+     "x": 0.3,
+     "y": 0.45,
+     "enter": "pop",
+     "at": "00-21-000",
+     "box": "marker"
+    }
+   ]
+  },
+  {
+   "bg": "00-22-180",
+   "image": "board",
+   "camera": {
+    "move": "push-in",
+    "amount": 0.06
+   },
+   "layers": [
+    {
+     "cutout": "lightbulb",
+     "sticker": true,
+     "x": -0.5,
+     "y": -0.05,
+     "width": 0.2,
+     "enter": "pop",
+     "at": "00-22-620",
+     "sound": "ding",
+     "idle": "bob"
+    },
+    {
+     "cutout": "barcode-label",
+     "sticker": true,
+     "x": 0.4,
+     "y": -0.05,
+     "width": 0.34,
+     "enter": "slide-left",
+     "at": "00-23-560"
+    },
+    {
+     "text": "A code a machine could read",
+     "style": "caption",
+     "x": 0,
+     "y": 0.78,
+     "enter": "type",
+     "at": "00-23-520",
+     "mark": {
+      "words": "machine",
+      "at": "00-23-900"
+     }
+    },
+    {
+     "text": "IN A FLASH",
+     "style": "label",
+     "x": 0.4,
+     "y": -0.62,
+     "enter": "pop",
+     "at": "00-24-900",
+     "box": "marker",
+     "sound": "shimmer"
+    }
+   ]
+  },
+  {
+   "bg": "00-26-020",
+   "image": "board",
+   "camera": {
+    "move": "pull-out",
+    "amount": 0.06
+   },
+   "layers": [
+    {
+     "cutout": "patent-paper",
+     "sticker": true,
+     "x": -0.6,
+     "y": 0.05,
+     "width": 0.24,
+     "enter": "pop",
+     "at": "00-26-140",
+     "sound": "stamp"
+    },
+    {
+     "text": "1952",
+     "style": "big",
+     "x": -0.6,
+     "y": -0.72,
+     "enter": "pop",
+     "at": "00-26-820",
+     "color": "accent"
+    },
+    {
+     "cutout": "laser",
+     "sticker": true,
+     "x": 0.0,
+     "y": 0.05,
+     "width": 0.26,
+     "enter": "pop",
+     "at": "00-29-300"
+    },
+    {
+     "cutout": "old-computer",
+     "sticker": true,
+     "x": 0.6,
+     "y": 0.05,
+     "width": 0.24,
+     "enter": "pop",
+     "at": "00-30-740",
+     "sound": "thud"
+    },
+    {
+     "text": "no cheap laser, no small computer",
+     "style": "caption",
+     "x": 0,
+     "y": 0.78,
+     "enter": "type",
+     "at": "00-28-520",
+     "mark": {
+      "words": "small computer",
+      "at": "00-30-360"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "00-32-160",
+   "image": "board",
+   "camera": {
+    "move": "push-in",
+    "amount": 0.06
+   },
+   "layers": [
+    {
+     "cutout": "hourglass",
+     "sticker": true,
+     "x": -0.45,
+     "y": 0.0,
+     "width": 0.18,
+     "enter": "pop",
+     "at": "00-32-300",
+     "idle": "sway"
+    },
+    {
+     "count": [
+      0,
+      20
+     ],
+     "after": "+ YEARS",
+     "style": "big",
+     "color": "accent",
+     "x": 0.35,
+     "y": -0.05,
+     "at": "00-33-680",
+     "dur": 0.9,
+     "sound": "counter"
+    },
+    {
+     "text": "The idea waited",
+     "style": "caption",
+     "x": 0,
+     "y": 0.78,
+     "enter": "type",
+     "at": "00-32-420",
+     "mark": {
+      "words": "waited",
+      "at": "00-32-860"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "00-35-380",
+   "camera": {
+    "move": "push-in",
+    "amount": 0.08
+   },
+   "layers": [
+    {
+     "text": "JUNE 26",
+     "style": "label",
+     "x": -0.6,
+     "y": -0.72,
+     "enter": "pop",
+     "at": "00-36-040"
+    },
+    {
+     "text": "1974",
+     "style": "big",
+     "x": -0.6,
+     "y": -0.42,
+     "enter": "pop",
+     "at": "00-37-480",
+     "color": "accent",
+     "sound": "stamp"
+    },
+    {
+     "text": "TROY, OHIO",
+     "style": "label",
+     "x": -0.6,
+     "y": -0.18,
+     "enter": "pop",
+     "at": "00-39-860"
+    },
+    {
+     "text": "A supermarket in Troy, Ohio",
+     "style": "caption",
+     "x": 0,
+     "y": 0.78,
+     "enter": "type",
+     "at": "00-38-900",
+     "mark": {
+      "words": "Troy, Ohio",
+      "at": "00-39-860"
+     }
+    }
+   ]
+  },
+  {
+   "bg": "00-41-520",
+   "image": "board",
+   "camera": {
+    "move": "drift",
+    "amount": 0.04
+   },
+   "layers": [
+    {
+     "cutout": "cashier",
+     "sticker": true,
+     "x": -0.62,
+     "y": 0.05,
+     "width": 0.17,
+     "enter": "slide-right",
+     "at": "00-41-550"
+    },
+    {
+     "cutout": "scanner",
+     "sticker": true,
+     "x": 0.2,
+     "y": 0.32,
+     "width": 0.36,
+     "enter": "pop",
+     "at": "00-43-480"
+    },
+    {
+     "cutout": "gum-pack",
+     "sticker": true,
+     "x": -0.25,
+     "y": -0.2,
+     "width": 0.12,
+     "enter": "pop",
+     "at": "00-42-520",
+     "move": {
+      "to": [
+       0.16,
+       0.18
+      ],
+      "at": "00-43-500",
+      "dur": 1.0
+     },
+     "react": {
+      "move": "hop",
+      "at": "00-44-900"
+     }
+    },
+    {
+     "text": "BEEP!",
+     "style": "big",
+     "x": 0.2,
+     "y": -0.55,
+     "enter": "pop",
+     "at": "00-44-900",
+     "color": "accent",
+     "sound": "ding",
+     "until": "00-45-850"
+    },
+    {
+     "count": [
+      0,
+      67
+     ],
+     "after": "\u00a2",
+     "style": "big",
+     "color": "accent",
+     "x": 0.62,
+     "y": -0.45,
+     "at": "00-45-900",
+     "dur": 0.8,
+     "sound": "coin"
+    }
+   ]
+  },
+  {
+   "bg": "00-47-740",
+   "image": "map-world",
+   "camera": {
+    "move": "pull-out",
+    "amount": 0.06
+   },
+   "layers": [
+    {
+     "text": "BILLIONS",
+     "style": "big",
+     "x": 0,
+     "y": 0.55,
+     "enter": "pop",
+     "at": "00-49-180",
+     "color": "accent",
+     "sound": "boom"
+    },
+    {
+     "text": "SCANNED EVERY DAY",
+     "style": "label",
+     "x": 0,
+     "y": 0.8,
+     "enter": "pop",
+     "at": "00-50-160"
+    },
+    {
+     "cutout": "barcode-label",
+     "sticker": true,
+     "x": -0.59,
+     "y": -0.31,
+     "width": 0.07,
+     "enter": "pop",
+     "at": "00-50-820"
+    },
+    {
+     "cutout": "barcode-label",
+     "sticker": true,
+     "x": -0.29,
+     "y": 0.23,
+     "width": 0.07,
+     "enter": "pop",
+     "at": "00-51-220"
+    },
+    {
+     "cutout": "barcode-label",
+     "sticker": true,
+     "x": 0.16,
+     "y": -0.5,
+     "width": 0.07,
+     "enter": "pop",
+     "at": "00-51-620"
+    },
+    {
+     "cutout": "barcode-label",
+     "sticker": true,
+     "x": 0.21,
+     "y": 0.23,
+     "width": 0.07,
+     "enter": "pop",
+     "at": "00-52-020"
+    },
+    {
+     "cutout": "barcode-label",
+     "sticker": true,
+     "x": 0.57,
+     "y": -0.02,
+     "width": 0.07,
+     "enter": "pop",
+     "at": "00-52-420"
+    },
+    {
+     "cutout": "barcode-label",
+     "sticker": true,
+     "x": 0.78,
+     "y": -0.31,
+     "width": 0.07,
+     "enter": "pop",
+     "at": "00-52-820"
+    }
+   ]
+  },
+  {
+   "bg": "00-53-920",
+   "image": "beach",
+   "camera": {
+    "move": "pull-out",
+    "amount": 0.08
+   },
+   "layers": [
+    {
+     "cutout": "woodland-sit",
+     "sticker": true,
+     "x": -0.45,
+     "y": 0.22,
+     "width": 0.24,
+     "enter": "fade",
+     "at": "00-53-950"
+    },
+    {
+     "line": [
+      [
+       0.1,
+       0.05
+      ],
+      [
+       0.1,
+       0.45
+      ]
+     ],
+     "at": "00-54-540",
+     "dur": 0.4,
+     "dashed": false,
+     "pinned": false
+    },
+    {
+     "line": [
+      [
+       0.25,
+       0.05
+      ],
+      [
+       0.25,
+       0.45
+      ]
+     ],
+     "at": "00-54-700",
+     "dur": 0.4,
+     "dashed": false,
+     "pinned": false
+    },
+    {
+     "line": [
+      [
+       0.4,
+       0.05
+      ],
+      [
+       0.4,
+       0.45
+      ]
+     ],
+     "at": "00-54-860",
+     "dur": 0.4,
+     "dashed": false,
+     "pinned": false
+    },
+    {
+     "text": "A few lines drawn in the sand",
+     "style": "caption",
+     "x": 0,
+     "y": 0.78,
+     "enter": "type",
+     "at": "00-54-200",
+     "mark": {
+      "words": "sand",
+      "at": "00-55-660"
+     }
+    }
+   ]
+  }
+ ],
+ "transitions": [
+  {
+   "after": "00-00-000",
+   "transition": "paper-wipe"
+  },
+  {
+   "after": "00-05-060",
+   "transition": "paper-wipe"
+  },
+  {
+   "after": "00-09-020",
+   "transition": "paper-tear"
+  },
+  {
+   "after": "00-17-800",
+   "transition": "paper-wipe"
+  },
+  {
+   "after": "00-22-180",
+   "transition": "flash"
+  },
+  {
+   "after": "00-26-020",
+   "transition": "paper-wipe"
+  },
+  {
+   "after": "00-32-160",
+   "transition": "paper-tear"
+  },
+  {
+   "after": "00-35-380",
+   "transition": "paper-wipe"
+  },
+  {
+   "after": "00-41-520",
+   "transition": "color-wipe"
+  },
+  {
+   "after": "00-47-740",
+   "transition": "iris"
+  }
+ ]
+}

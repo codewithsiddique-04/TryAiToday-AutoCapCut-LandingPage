@@ -1,0 +1,662 @@
+{
+  "version": 4,
+  "look": {
+    "style": "hand-drawn"
+  },
+  "sound": {
+    "pops": true,
+    "whooshes": true
+  },
+  "scenes": [
+    {
+      "bg": "00-00-000",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.08
+      },
+      "layers": [
+        {
+          "cutout": "trumpeter",
+          "x": 0.42,
+          "height": 0.58,
+          "enter": "fade",
+          "at": "00-02-000",
+          "idle": "breathe",
+          "depth": "mid",
+          "react": {
+            "move": "hop",
+            "at": "00-02-520"
+          }
+        },
+        {
+          "cutout": "marcus-yawn",
+          "x": -0.38,
+          "height": 0.58,
+          "enter": "rise",
+          "at": "00-05-060",
+          "idle": "breathe"
+        },
+        {
+          "text": "A Roman army camp",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-00-300",
+          "until": "00-03-400"
+        },
+        {
+          "text": "Marcus, a young soldier",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-03-480",
+          "mark": {
+            "words": "Marcus",
+            "at": "00-03-600"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "00-06-760",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.06
+      },
+      "layers": [
+        {
+          "cutout": "marcus-eat",
+          "x": -0.15,
+          "height": 0.58,
+          "enter": "fade",
+          "at": "00-06-900",
+          "idle": "breathe"
+        },
+        {
+          "text": "Breakfast is quick",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-07-000",
+          "until": "00-08-300"
+        },
+        {
+          "text": "Cold porridge and bread, standing up",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-08-360",
+          "mark": {
+            "words": "standing up",
+            "at": "00-09-920"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "00-11-060",
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.1
+      },
+      "layers": [
+        {
+          "cutout": [
+            "marcus-march-a",
+            "marcus-march-b"
+          ],
+          "every": 0.25,
+          "height": 0.58,
+          "at": "00-11-300",
+          "path": {
+            "move": "walk",
+            "from": -1.3,
+            "to": 0.35,
+            "at": "00-11-300",
+            "dur": 7.6
+          }
+        },
+        {
+          "count": [
+            0,
+            30
+          ],
+          "after": " km",
+          "style": "big",
+          "x": -0.45,
+          "y": -0.62,
+          "at": "00-12-260",
+          "dur": 0.8,
+          "sound": "counter",
+          "until": "00-16-100",
+          "exit": "fade"
+        },
+        {
+          "text": "IN ONE DAY",
+          "style": "label",
+          "x": -0.45,
+          "y": -0.3,
+          "enter": "pop",
+          "at": "00-13-280",
+          "until": "00-16-100",
+          "exit": "fade"
+        },
+        {
+          "count": [
+            0,
+            30
+          ],
+          "after": " kg",
+          "style": "big",
+          "x": 0.45,
+          "y": -0.62,
+          "at": "00-14-660",
+          "dur": 0.8,
+          "sound": "counter",
+          "until": "00-16-100",
+          "exit": "fade"
+        },
+        {
+          "text": "ARMOUR",
+          "style": "label",
+          "x": -0.6,
+          "y": -0.62,
+          "enter": "pop",
+          "at": "00-16-220"
+        },
+        {
+          "text": "FOOD",
+          "style": "label",
+          "x": -0.2,
+          "y": -0.62,
+          "enter": "pop",
+          "at": "00-16-680"
+        },
+        {
+          "text": "TOOLS",
+          "style": "label",
+          "x": 0.2,
+          "y": -0.62,
+          "enter": "pop",
+          "at": "00-17-400"
+        },
+        {
+          "text": "A COOKING POT",
+          "style": "label",
+          "x": 0.6,
+          "y": -0.62,
+          "enter": "pop",
+          "at": "00-18-680"
+        }
+      ]
+    },
+    {
+      "bg": "00-19-800",
+      "camera": {
+        "move": "pan-right",
+        "amount": 0.08
+      },
+      "layers": [
+        {
+          "cutout": "soldier-march",
+          "x": -0.15,
+          "height": 0.58,
+          "enter": "fade",
+          "at": "00-19-850",
+          "idle": "bob",
+          "depth": "back"
+        },
+        {
+          "cutout": "soldier-march",
+          "x": 0.25,
+          "height": 0.58,
+          "enter": "fade",
+          "at": "00-19-850",
+          "idle": "bob",
+          "depth": "back"
+        },
+        {
+          "cutout": [
+            "marcus-march-a",
+            "marcus-march-b"
+          ],
+          "every": 0.25,
+          "height": 0.58,
+          "at": "00-20-400",
+          "path": {
+            "move": "walk",
+            "from": -0.75,
+            "to": 0.15,
+            "at": "00-20-400",
+            "dur": 3.6
+          },
+          "depth": "mid",
+          "poses": [
+            {
+              "cutout": "marcus-idle",
+              "at": "00-24-000"
+            }
+          ]
+        },
+        {
+          "cutout": [
+            "centurion-walk-a",
+            "centurion-walk-b"
+          ],
+          "every": 0.25,
+          "height": 0.58,
+          "at": "00-19-920",
+          "path": {
+            "move": "walk",
+            "from": -1.35,
+            "to": -0.55,
+            "at": "00-19-920",
+            "dur": 2.3
+          },
+          "poses": [
+            {
+              "cutout": "centurion-shout",
+              "at": "00-22-320"
+            }
+          ]
+        },
+        {
+          "text": "CENTURION",
+          "style": "label",
+          "x": -0.62,
+          "y": -0.55,
+          "enter": "pop",
+          "at": "00-20-100",
+          "sound": "click"
+        },
+        {
+          "text": "Nobody falls behind",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-22-320"
+        }
+      ]
+    },
+    {
+      "bg": "00-24-080",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.05
+      },
+      "layers": [
+        {
+          "cutout": "marcus-idle",
+          "x": -0.25,
+          "height": 0.58,
+          "enter": "fade",
+          "at": "00-24-200",
+          "idle": "breathe"
+        },
+        {
+          "cutout": "centurion-idle",
+          "x": 0.4,
+          "height": 0.58,
+          "enter": "fade",
+          "at": "00-25-120",
+          "idle": "breathe",
+          "flip": true,
+          "poses": [
+            {
+              "cutout": "centurion-shout",
+              "at": "00-26-900"
+            }
+          ]
+        },
+        {
+          "text": "An empty field",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-25-680",
+          "until": "00-26-800"
+        },
+        {
+          "text": "But nobody rests",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-26-900",
+          "mark": {
+            "words": "nobody rests",
+            "at": "00-27-220"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "00-28-520",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.08
+      },
+      "layers": [
+        {
+          "cutout": "soldier-dig-a",
+          "x": 0.55,
+          "height": 0.58,
+          "enter": "fade",
+          "at": "00-28-600",
+          "idle": "bob",
+          "depth": "back"
+        },
+        {
+          "cutout": "soldier-dig-b",
+          "x": 0.15,
+          "height": 0.58,
+          "enter": "fade",
+          "at": "00-28-800",
+          "idle": "bob",
+          "depth": "back"
+        },
+        {
+          "text": "A brand-new camp, every night",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-29-160",
+          "until": "00-31-000",
+          "mark": {
+            "words": "brand-new",
+            "at": "00-29-720"
+          }
+        },
+        {
+          "text": "DITCH",
+          "style": "label",
+          "x": -0.5,
+          "y": -0.55,
+          "enter": "pop",
+          "at": "00-31-180",
+          "sound": "click"
+        },
+        {
+          "text": "WALL OF EARTH",
+          "style": "label",
+          "x": 0.0,
+          "y": -0.55,
+          "enter": "pop",
+          "at": "00-31-940",
+          "sound": "click"
+        },
+        {
+          "text": "SHARP STAKES",
+          "style": "label",
+          "x": 0.5,
+          "y": -0.55,
+          "enter": "pop",
+          "at": "00-33-580",
+          "sound": "click"
+        },
+        {
+          "cutout": [
+            "marcus-dig-a",
+            "marcus-dig-b"
+          ],
+          "every": 0.45,
+          "x": -0.5,
+          "height": 0.58,
+          "enter": "fade",
+          "at": "00-34-340",
+          "poses": [
+            {
+              "cutout": "marcus-hands",
+              "at": "00-35-980"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "00-36-720",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.06
+      },
+      "layers": [
+        {
+          "cutout": "centurion-idle",
+          "x": 0.55,
+          "height": 0.58,
+          "enter": "fade",
+          "at": "00-36-900",
+          "idle": "breathe",
+          "depth": "mid",
+          "flip": true
+        },
+        {
+          "cutout": [
+            "marcus-sword-a",
+            "marcus-sword-b"
+          ],
+          "every": 0.4,
+          "x": -0.2,
+          "height": 0.58,
+          "flip": true,
+          "enter": "fade",
+          "at": "00-37-440",
+          "poses": [
+            {
+              "cutout": "marcus-idle",
+              "at": "00-41-940"
+            }
+          ],
+          "react": {
+            "move": "hop",
+            "at": "00-42-260"
+          }
+        },
+        {
+          "text": "WOODEN SWORDS",
+          "style": "label",
+          "x": -0.2,
+          "y": -0.62,
+          "enter": "pop",
+          "at": "00-37-940",
+          "sound": "click",
+          "until": "00-40-700"
+        },
+        {
+          "text": "Twice as heavy as real ones",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-39-040",
+          "mark": {
+            "words": "Twice as heavy",
+            "at": "00-39-560"
+          },
+          "until": "00-40-700"
+        },
+        {
+          "text": "So a real fight feels easy",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-40-800",
+          "mark": {
+            "words": "easy",
+            "at": "00-42-260"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "00-42-780",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.08
+      },
+      "layers": [
+        {
+          "cutout": "marcus-watch",
+          "x": 0.05,
+          "height": 0.58,
+          "enter": "rise",
+          "at": "00-44-260",
+          "idle": "sway",
+          "poses": [
+            {
+              "cutout": "marcus-alert",
+              "at": "00-49-340"
+            }
+          ],
+          "react": {
+            "move": "recoil",
+            "at": "00-49-340"
+          }
+        },
+        {
+          "text": "Night watch",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-43-000",
+          "until": "00-46-200"
+        },
+        {
+          "text": "He must not fall asleep",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-46-280",
+          "mark": {
+            "words": "fall asleep",
+            "at": "00-46-860"
+          },
+          "until": "00-48-100"
+        },
+        {
+          "text": "zzz",
+          "style": "label",
+          "x": 0.32,
+          "y": -0.45,
+          "enter": "pop",
+          "at": "00-47-400",
+          "until": "00-49-300"
+        },
+        {
+          "text": "A guard who sleeps...",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-48-220",
+          "until": "00-49-300"
+        },
+        {
+          "text": "...is beaten by his own friends",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-49-340",
+          "mark": {
+            "words": "own friends",
+            "at": "00-50-060"
+          }
+        }
+      ]
+    },
+    {
+      "bg": "00-51-320",
+      "camera": {
+        "move": "push-in",
+        "amount": 0.06
+      },
+      "layers": [
+        {
+          "cutout": "trumpeter",
+          "x": 0.42,
+          "height": 0.58,
+          "enter": "fade",
+          "at": "00-51-400",
+          "idle": "breathe",
+          "depth": "mid",
+          "react": {
+            "move": "hop",
+            "at": "00-51-840"
+          }
+        },
+        {
+          "cutout": "marcus-groan",
+          "x": -0.3,
+          "height": 0.58,
+          "enter": "fade",
+          "at": "00-52-240",
+          "idle": "breathe",
+          "until": "00-54-280",
+          "exit": "cut"
+        },
+        {
+          "text": "A new day",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-53-200",
+          "until": "00-54-200"
+        },
+        {
+          "text": "The same march",
+          "style": "caption",
+          "x": 0,
+          "y": -0.8,
+          "at": "00-54-280",
+          "mark": {
+            "words": "same",
+            "at": "00-54-360"
+          }
+        },
+        {
+          "cutout": [
+            "marcus-march-a",
+            "marcus-march-b"
+          ],
+          "every": 0.25,
+          "height": 0.58,
+          "at": "00-54-280",
+          "path": {
+            "move": "walk",
+            "from": -0.3,
+            "to": 1.4,
+            "at": "00-54-280",
+            "dur": 1.05
+          }
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "after": "00-00-000",
+      "transition": "paper-wipe"
+    },
+    {
+      "after": "00-06-760",
+      "transition": "paper-wipe"
+    },
+    {
+      "after": "00-19-800",
+      "transition": "paper-wipe"
+    },
+    {
+      "after": "00-24-080",
+      "transition": "paper-tear"
+    },
+    {
+      "after": "00-28-520",
+      "transition": "paper-wipe"
+    },
+    {
+      "after": "00-36-720",
+      "transition": "iris"
+    },
+    {
+      "after": "00-42-780",
+      "transition": "iris"
+    }
+  ]
+}
