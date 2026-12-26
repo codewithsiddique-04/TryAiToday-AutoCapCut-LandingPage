@@ -235,11 +235,13 @@ viewfinder    A camera viewfinder: corner marks, a blinking REC light
 7. SOUND
 ---------------------------------------------------------------------
 "sound": { "pops": true, "whooshes": true, "typing": true,
-           "music": "music.mp3", "music_volume": 0.15 }
+           "music": "music.mp3", "music_volume": 0.15,
+           "sfx_volume": 0.5 }
 pops      every item that pops in makes a pop.
 whooshes  every drawn transition plays its own sound.
 typing    a typing sound under captions that type on.
 music     a file in the media folder, played from the start, quietly.
+sfx_volume  how loud all effects are, 0 to 1 (0.5 when left out).
 
 Named sounds ("sound": "<name>" on an item or cut-out, or in a shot's
 "sfx" list) always play, with or without the block above:
