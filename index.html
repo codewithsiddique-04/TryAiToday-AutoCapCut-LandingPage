@@ -42,7 +42,7 @@
         <a href="#download" class="btn btn-metal">Download</a>
         <a href="#how" class="btn btn-ghost">See how it works</a>
       </div>
-      <div class="platforms">For CapCut desktop on Windows and Mac (Apple silicon).</div>
+      <div class="platforms">For CapCut desktop on Windows and Mac (Apple silicon and Intel).</div>
     </div>
     <div class="stage" aria-hidden="true">
       <div class="app">
@@ -172,9 +172,9 @@
       <p class="lede">Version <span data-acc-ver>1.0.2</span>. Free to download: sign in with Google and build your first timelines. Close CapCut before you build.</p>
       <div class="cta" style="justify-content:center;margin-top:22px">
         <a class="btn btn-metal" data-acc-dl="windows" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/v1.0.2/TryAIToday-AutoCapCut-1.0.2.exe">Download for Windows</a>
-        <a class="btn btn-ghost" data-acc-dl="mac" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/v1.0.2/TryAIToday.AutoCapCut-1.0.2-arm64.dmg">Download for Mac</a>
+        <a class="btn btn-ghost" id="macDownload" aria-haspopup="dialog" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/latest">Download for Mac</a>
       </div>
-      <p class="platforms">Mac: Apple silicon (M1 or newer). The app isn't signed by Apple yet: the first time, right-click it and choose Open. · <a href="https://github.com/codewithsiddique-04/autocapcut-releases/releases" target="_blank" rel="noopener" class="inlink">All versions</a> · <a href="https://discord.gg/5sxVBf3kx8" target="_blank" rel="noopener" class="inlink">Help on Discord</a></p>
+      <p class="platforms">Mac: Apple silicon (M1 or newer) and Intel. The app isn't signed by Apple yet: the first time, right-click it and choose Open. · <a href="https://github.com/codewithsiddique-04/autocapcut-releases/releases" target="_blank" rel="noopener" class="inlink">All versions</a> · <a href="https://discord.gg/5sxVBf3kx8" target="_blank" rel="noopener" class="inlink">Help on Discord</a></p>
     </div>
   </section>
 
@@ -216,15 +216,50 @@
   <div class="wrap disc">Not affiliated with, endorsed by, or sponsored by ByteDance, CapCut or Google. CapCut is a trademark of its owner; Google Flow is a trademark of Google LLC.</div>
 </footer>
 <!-- /@footer -->
+<!-- Mac: which one? The button's own link (both files) is used when the dialog can't open. -->
+<style>
+.macpick{margin:auto;border:1px solid var(--line);border-radius:18px;padding:0;background:var(--surface);color:var(--silver);width:min(460px,calc(100vw - 32px));box-shadow:0 30px 80px -20px rgba(0,0,0,.7)}
+.macpick::backdrop{background:rgba(6,6,8,.72);backdrop-filter:blur(3px)}
+.macpick .in{padding:26px 24px 22px;position:relative;text-align:center}
+.macpick h3{margin:0 0 6px;font-size:19px;color:var(--silver-bright);letter-spacing:-.2px}
+.macpick p{color:var(--muted);font-size:14px}
+.macpick p b{color:var(--silver)}
+.macpick .x{position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:10px;border:1px solid transparent;background:none;color:var(--muted);font-size:20px;line-height:1;cursor:pointer}
+.macpick .x:hover{color:var(--silver-bright);border-color:var(--line)}
+.macpick .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 16px}
+.macpick .two a{display:flex;flex-direction:column;padding:18px 12px;border-radius:14px;border:1px solid var(--line);background:var(--raised);transition:border-color .15s}
+.macpick .two a:hover,.macpick .two a:focus-visible{border-color:var(--silver-dim)}
+.macpick .two b{display:block;font-size:16px;color:var(--silver-bright)}
+.macpick .two span{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.macpick .two em{display:block;font-style:normal;font-weight:700;font-size:13.5px;color:var(--silver);margin-top:auto;padding-top:12px}
+.macpick .fine{font-size:12.5px;margin-top:10px}
+@media (max-width:420px){.macpick .two{grid-template-columns:1fr}}
+</style>
+<dialog class="macpick" id="macPick" aria-labelledby="macPickTitle"><div class="in">
+  <button type="button" class="x" aria-label="Close">×</button>
+  <h3 id="macPickTitle">Which Mac do you have?</h3>
+  <p>Click the Apple menu, then <b>About This Mac</b>.</p>
+  <div class="two">
+    <a data-acc-dl="mac" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/v1.0.2/TryAIToday.AutoCapCut-1.0.2-arm64.dmg"><b>Apple silicon</b><span>It says “Chip: Apple M1” or newer</span><em>Download</em></a>
+    <a data-acc-dl="mac_intel" href="https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/v1.0.2/TryAIToday.AutoCapCut-1.0.2-x64.dmg"><b>Intel</b><span>It says “Processor: Intel”</span><em>Download</em></a>
+  </div>
+  <p class="fine">The first time, right-click the app and choose Open. On an Intel Mac, making words from a voiceover takes longer.</p>
+</div></dialog>
 <script src="assets/site.js"></script>
 <script src="assets/tryaitoday-store.js" defer></script>
 <script>
+  const macPick = document.getElementById("macPick");
+  document.getElementById("macDownload").addEventListener("click", (e) => {
+    if (!macPick.showModal) return;
+    e.preventDefault(); macPick.showModal();
+  });
+  macPick.addEventListener("click", (e) => { if (e.target === macPick || e.target.closest(".x, a")) macPick.close(); });
   // Download buttons follow the newest release (latest.json in the releases repo); the links above are the fallback.
   fetch("https://raw.githubusercontent.com/codewithsiddique-04/autocapcut-releases/main/latest.json", { cache: "no-store" })
     .then((r) => (r.ok ? r.json() : null))
     .then((m) => {
       if (!m || !m.version) return;
-      for (const os of ["windows", "mac"]) {
+      for (const os of ["windows", "mac", "mac_intel"]) {
         const a = document.querySelector(`[data-acc-dl="${os}"]`);
         if (a && /^https:\/\/github\.com\/codewithsiddique-04\/autocapcut-releases\//.test(m[os] || "")) a.href = m[os];
       }
